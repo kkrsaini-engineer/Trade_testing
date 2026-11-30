@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-27",
-  "opening_balance": 41443.75673954422,
-  "total_capital_in_positions": 419527.27999999997,
-  "remaining_balance": 52581.341632344236,
-  "portfolio_value": 472108.6216323442,
-  "realized_pnl": -27777.859817851066,
-  "portfolio_return_percent": -5.5782756735311585,
+  "date": "2026-11-30",
+  "opening_balance": 52581.341632344236,
+  "total_capital_in_positions": 414025.04000000004,
+  "remaining_balance": 58176.13026474422,
+  "portfolio_value": 472201.17026474426,
+  "realized_pnl": -27827.871185451073,
+  "portfolio_return_percent": -5.559765947051148,
   "opened_today": [],
   "closed_today": [],
   "open_positions_now": 22
