@@ -1,0 +1,18 @@
+{
+  "symbol": "MGEL.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 727,
+  "entry_price": 17.190000534057617,
+  "exit_price": 18.99,
+  "status": "OPEN",
+  "realized_pnl": 1250.3149400443403,
+  "realized_pnl_percent": 10.004816315423236,
+  "max_profit_percent": 12.565441529003413,
+  "max_drawdown_percent": 6.224547187792614,
+  "regime": "BULL",
+  "confidence": 58.52,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; Profit protection activated.; costs Rs 58.28 deducted",
+  "id": "trade_1796096919764",
+  "timestamp": 1796096919.7648957
+}

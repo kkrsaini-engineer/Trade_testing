@@ -1,12 +1,21 @@
 {
-  "date": "2026-11-30",
-  "opening_balance": 52581.341632344236,
-  "total_capital_in_positions": 414025.04000000004,
-  "remaining_balance": 58176.13026474422,
-  "portfolio_value": 472201.17026474426,
-  "realized_pnl": -27827.871185451073,
-  "portfolio_return_percent": -5.559765947051148,
+  "date": "2026-12-01",
+  "opening_balance": 58176.13026474422,
+  "total_capital_in_positions": 354126.60000000003,
+  "remaining_balance": 121215.2542077885,
+  "portfolio_value": 475341.85420778854,
+  "realized_pnl": -24505.027242406846,
+  "portfolio_return_percent": -4.931629158442292,
   "opened_today": [],
-  "closed_today": [],
-  "open_positions_now": 22
+  "closed_today": [
+    {
+      "symbol": "SHREEJISPG.NS",
+      "pnl": 1653.0108424799987
+    },
+    {
+      "symbol": "KARURVYSYA.NS",
+      "pnl": -1757.2622652000005
+    }
+  ],
+  "open_positions_now": 20
 }

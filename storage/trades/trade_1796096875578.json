@@ -1,0 +1,18 @@
+{
+  "symbol": "THELEELA.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 18,
+  "entry_price": 659.25,
+  "exit_price": 721.0,
+  "status": "OPEN",
+  "realized_pnl": 1055.5543394999995,
+  "realized_pnl_percent": 8.895245771710272,
+  "max_profit_percent": 9.654910883579822,
+  "max_drawdown_percent": 1.9795221843003343,
+  "regime": "BULL",
+  "confidence": 63.67,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 55.95 deducted",
+  "id": "trade_1796096875578",
+  "timestamp": 1796096875.5782678
+}

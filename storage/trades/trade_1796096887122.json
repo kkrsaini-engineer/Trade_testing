@@ -1,0 +1,18 @@
+{
+  "symbol": "KARURVYSYA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 66,
+  "entry_price": 378.75,
+  "exit_price": 353.55,
+  "status": "CLOSED",
+  "realized_pnl": -1757.2622652000005,
+  "realized_pnl_percent": -7.029752036003602,
+  "max_profit_percent": 1.0297013588077557,
+  "max_drawdown_percent": 7.194719471947194,
+  "regime": "BULL",
+  "confidence": 49.75,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 94.06 deducted",
+  "id": "trade_1796096887122",
+  "timestamp": 1796096887.122172
+}
