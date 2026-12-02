@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_JAYBARMARU_NS_1796183250769",
+  "symbol": "JAYBARMARU.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-02",
+  "entry_price": 132.8000030517578,
+  "buy_probability": 90.38,
+  "buy_confidence": 78.38,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -0.15% (0.03x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'JAYBARMARU.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1796183250.7693427,
+  "updated_at": 1796183250.769343
+}

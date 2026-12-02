@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 121215.2542077885,
-  "used_capital": 346719.0005054474,
+  "available_capital": 47115.75329226116,
+  "used_capital": 420818.50142097473,
   "total_pnl": -24505.027242406846,
   "total_pnl_percent": -4.901005448481369,
-  "exposure": 0.6934380010108948,
+  "exposure": 0.8416370028419494,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 472172.12881454895,
@@ -393,6 +393,63 @@
       "updated_at": 1796096910.3695605,
       "partial_taken": false,
       "stop_level": 3045.85
+    },
+    "PARAS.NS": {
+      "symbol": "PARAS.NS",
+      "quantity": 17,
+      "entry_price": 1430.699951171875,
+      "current_price": 1430.699951171875,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 1430.699951171875,
+      "lowest_price": 1430.699951171875,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1796183230.5842264,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "JAYBARMARU.NS": {
+      "symbol": "JAYBARMARU.NS",
+      "quantity": 188,
+      "entry_price": 132.8000030517578,
+      "current_price": 132.8000030517578,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 132.8000030517578,
+      "lowest_price": 132.8000030517578,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1796183250.769325,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "KOTAKBANK.NS": {
+      "symbol": "KOTAKBANK.NS",
+      "quantity": 48,
+      "entry_price": 516.9000244140625,
+      "current_price": 516.9000244140625,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 516.9000244140625,
+      "lowest_price": 516.9000244140625,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1796183270.9020917,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13043,5 +13100,5 @@
     "SUNPHARMA.NS": "Healthcare",
     "GRASIM.NS": "Basic Materials"
   },
-  "saved_at": 1796096941.1286697
+  "saved_at": 1796183270.9103591
 }

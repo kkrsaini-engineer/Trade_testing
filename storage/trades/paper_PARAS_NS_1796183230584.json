@@ -1,0 +1,13 @@
+{
+  "id": "paper_PARAS_NS_1796183230584",
+  "symbol": "PARAS.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 17,
+  "entry_price": 1430.699951171875,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 77.32,
+  "reasons": "Morning Executor: gap -0.51% (0.13x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'PARAS.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796183230.5913603
+}
