@@ -6,20 +6,34 @@
   "entry_price": 132.8000030517578,
   "buy_probability": 90.38,
   "buy_confidence": 78.38,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 62.2,
   "entry_reasons": [
     "Morning Executor: gap -0.15% (0.03x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'JAYBARMARU.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'JAYBARMARU.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-02",
+      "current_price": 131.7,
+      "current_pnl": -206.8005737304709,
+      "current_buy_confidence": 62.2,
+      "current_sell_confidence": 25.7,
+      "current_exit_score": 56.17,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796183250.7693427,
-  "updated_at": 1796183250.769343
+  "updated_at": 1796183394.069131
 }

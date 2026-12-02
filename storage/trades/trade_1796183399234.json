@@ -1,0 +1,18 @@
+{
+  "symbol": "ADANIPORTS.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 12,
+  "entry_price": 1936.0,
+  "exit_price": 1852.42,
+  "status": "CLOSED",
+  "realized_pnl": -1092.3393405599982,
+  "realized_pnl_percent": -4.701873883264454,
+  "max_profit_percent": 0.8729351453544679,
+  "max_drawdown_percent": 4.669422748660254,
+  "regime": "BULL",
+  "confidence": 55.17,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 89.38 deducted",
+  "id": "trade_1796183399234",
+  "timestamp": 1796183399.2340589
+}

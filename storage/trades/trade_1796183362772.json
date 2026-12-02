@@ -1,0 +1,18 @@
+{
+  "symbol": "PETRONET.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 40,
+  "entry_price": 309.95001220703125,
+  "exit_price": 334.71,
+  "status": "CLOSED",
+  "realized_pnl": 1679.7359521880844,
+  "realized_pnl_percent": 7.524798391287805,
+  "max_profit_percent": 8.501362977310361,
+  "max_drawdown_percent": 0.5000865460561877,
+  "regime": "BULL",
+  "confidence": 68.1,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 57.47 deducted",
+  "id": "trade_1796183362772",
+  "timestamp": 1796183362.7727456
+}

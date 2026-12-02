@@ -1,5 +1,15 @@
 {
   "2026-12-02": [
-    "morning_exec::2026-12-02::09:17:50.927973"
+    "morning_exec::2026-12-02::09:17:50.927973",
+    "paper_trading_started::2026-12-02::09:18:42.101733",
+    "monitoring_summary::2026-12-02::09:20:04.411953",
+    "holding_status::2026-12-02::part1::09:20:05.034855",
+    "holding_status::2026-12-02::part2::09:20:05.542102",
+    "holding_status::2026-12-02::part3::09:20:06.030302",
+    "holding_status::2026-12-02::part4::09:20:06.568791",
+    "portfolio_summary::2026-12-02::09:20:07.194911",
+    "analysis_summary::2026-12-02::09:20:08.316747",
+    "learning_summary::2026-12-02::09:20:10.927898",
+    "optimizer_recommendation::2026-12-02::09:20:11.639219"
   ]
 }

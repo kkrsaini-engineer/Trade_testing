@@ -1,20 +1,24 @@
 {
-  "date": "2026-12-01",
-  "opening_balance": 58176.13026474422,
-  "total_capital_in_positions": 354126.60000000003,
-  "remaining_balance": 121215.2542077885,
-  "portfolio_value": 475341.85420778854,
-  "realized_pnl": -24505.027242406846,
-  "portfolio_return_percent": -4.931629158442292,
+  "date": "2026-12-02",
+  "opening_balance": 47115.75329226116,
+  "total_capital_in_positions": 379360.3,
+  "remaining_balance": 94745.29377352644,
+  "portfolio_value": 474105.59377352643,
+  "realized_pnl": -25508.967676668897,
+  "portfolio_return_percent": -5.178881245294714,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "SHREEJISPG.NS",
-      "pnl": 1653.0108424799987
+      "symbol": "PETRONET.NS",
+      "pnl": 1679.7359521880844
     },
     {
-      "symbol": "KARURVYSYA.NS",
-      "pnl": -1757.2622652000005
+      "symbol": "BSE.NS",
+      "pnl": 1743.7799456699995
+    },
+    {
+      "symbol": "ADANIPORTS.NS",
+      "pnl": -1092.3393405599982
     }
   ],
   "open_positions_now": 20
