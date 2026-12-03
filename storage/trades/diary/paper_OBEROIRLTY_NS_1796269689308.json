@@ -6,20 +6,34 @@
   "entry_price": 1964.0,
   "buy_probability": 87.53,
   "buy_confidence": 74.98,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 66.26,
   "entry_reasons": [
     "Morning Executor: gap +0.43% (0.16x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'OBEROIRLTY.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'OBEROIRLTY.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-03",
+      "current_price": 1939.6,
+      "current_pnl": -292.8000000000011,
+      "current_buy_confidence": 66.26,
+      "current_sell_confidence": 24.09,
+      "current_exit_score": 57.23,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796269689.3080275,
-  "updated_at": 1796269689.3080275
+  "updated_at": 1796269872.7068453
 }

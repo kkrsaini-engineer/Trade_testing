@@ -12,6 +12,15 @@
     "analysis_summary::2026-12-03::09:12:35.775231",
     "learning_summary::2026-12-03::09:12:38.287972",
     "optimizer_recommendation::2026-12-03::09:12:39.238544",
-    "morning_exec::2026-12-03::09:19:30.358601"
+    "morning_exec::2026-12-03::09:19:30.358601",
+    "paper_trading_started::2026-12-03::09:20:21.445778",
+    "monitoring_summary::2026-12-03::09:21:52.436072",
+    "holding_status::2026-12-03::part1::09:21:53.062861",
+    "holding_status::2026-12-03::part2::09:21:53.642839",
+    "holding_status::2026-12-03::part3::09:21:54.239850",
+    "portfolio_summary::2026-12-03::09:21:54.863725",
+    "analysis_summary::2026-12-03::09:21:56.047757",
+    "learning_summary::2026-12-03::09:21:58.906135",
+    "optimizer_recommendation::2026-12-03::09:21:59.795422"
   ]
 }

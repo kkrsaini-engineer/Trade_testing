@@ -1,57 +1,12 @@
 {
   "date": "2026-12-03",
-  "opening_balance": 46112.991954678786,
-  "total_capital_in_positions": 228654.43,
-  "remaining_balance": 241432.45900388242,
-  "portfolio_value": 470086.8890038824,
-  "realized_pnl": -29419.43244631289,
-  "portfolio_return_percent": -5.982622199223517,
+  "opening_balance": 44749.18069119932,
+  "total_capital_in_positions": 424877.83999999997,
+  "remaining_balance": 44749.18069119932,
+  "portfolio_value": 469627.0206911993,
+  "realized_pnl": -29834.420758996,
+  "portfolio_return_percent": -6.074595861760143,
   "opened_today": [],
-  "closed_today": [
-    {
-      "symbol": "MUFIN.NS",
-      "pnl": -972.6517295600029
-    },
-    {
-      "symbol": "TVSMOTOR.NS",
-      "pnl": -145.30535384238283
-    },
-    {
-      "symbol": "MANKIND.NS",
-      "pnl": 275.4832598999974
-    },
-    {
-      "symbol": "SUNPHARMA.NS",
-      "pnl": -53.803135437743094
-    },
-    {
-      "symbol": "JAYBARMARU.NS",
-      "pnl": -90.89079385949765
-    },
-    {
-      "symbol": "ABCAPITAL.NS",
-      "pnl": 144.16303294999977
-    },
-    {
-      "symbol": "GRASIM.NS",
-      "pnl": -324.1637291152347
-    },
-    {
-      "symbol": "GLENMARK.NS",
-      "pnl": 397.88009999999986
-    },
-    {
-      "symbol": "MGEL.NS",
-      "pnl": 1905.4073395486823
-    },
-    {
-      "symbol": "THELEELA.NS",
-      "pnl": 2103.289392300001
-    },
-    {
-      "symbol": "KOTAKBANK.NS",
-      "pnl": 21.39728614570413
-    }
-  ],
-  "open_positions_now": 11
+  "closed_today": [],
+  "open_positions_now": 19
 }

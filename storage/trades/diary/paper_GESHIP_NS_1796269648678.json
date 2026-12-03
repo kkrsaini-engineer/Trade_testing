@@ -6,20 +6,34 @@
   "entry_price": 1665.5999755859375,
   "buy_probability": 88.58,
   "buy_confidence": 76.02,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 66.5,
   "entry_reasons": [
     "Morning Executor: gap +0.20% (0.07x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'GESHIP.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'GESHIP.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-03",
+      "current_price": 1635.5,
+      "current_pnl": -451.4996337890625,
+      "current_buy_confidence": 66.5,
+      "current_sell_confidence": 20.61,
+      "current_exit_score": 57.23,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796269648.6783617,
-  "updated_at": 1796269648.678362
+  "updated_at": 1796269859.5090587
 }
