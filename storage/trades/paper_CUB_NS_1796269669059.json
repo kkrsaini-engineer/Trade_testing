@@ -1,0 +1,13 @@
+{
+  "id": "paper_CUB_NS_1796269669059",
+  "symbol": "CUB.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 105,
+  "entry_price": 236.6999969482422,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 75.35,
+  "reasons": "Morning Executor: gap -0.00% (0.00x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'CUB.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269669.0604951
+}

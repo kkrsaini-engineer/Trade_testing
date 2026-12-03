@@ -1,0 +1,13 @@
+{
+  "id": "paper_AEGISVOPAK_NS_1796269628438",
+  "symbol": "AEGISVOPAK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 81,
+  "entry_price": 305.6499938964844,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 75.93,
+  "reasons": "Morning Executor: gap +0.82% (0.22x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'AEGISVOPAK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269628.4449136
+}

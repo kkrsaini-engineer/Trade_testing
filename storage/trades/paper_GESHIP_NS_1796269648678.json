@@ -1,0 +1,13 @@
+{
+  "id": "paper_GESHIP_NS_1796269648678",
+  "symbol": "GESHIP.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 15,
+  "entry_price": 1665.5999755859375,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 76.02,
+  "reasons": "Morning Executor: gap +0.20% (0.07x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'GESHIP.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269648.6817794
+}

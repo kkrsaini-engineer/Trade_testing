@@ -1,0 +1,13 @@
+{
+  "id": "paper_MAHABANK_NS_1796269770340",
+  "symbol": "MAHABANK.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 237,
+  "entry_price": 99.98999786376953,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 75.32,
+  "reasons": "Morning Executor: gap +0.39% (0.12x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'MAHABANK.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269770.3422818
+}
