@@ -1,0 +1,18 @@
+{
+  "symbol": "GRASIM.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 4,
+  "entry_price": 3178.89990234375,
+  "exit_price": 3112.0,
+  "status": "CLOSED",
+  "realized_pnl": -324.1637291152347,
+  "realized_pnl_percent": -2.5493389149830903,
+  "max_profit_percent": 1.8905942150597193,
+  "max_drawdown_percent": 2.167413396469365,
+  "regime": "BULL",
+  "confidence": 54.61,
+  "reasons": "Below preferred risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 56.56 deducted",
+  "id": "trade_1796269331093",
+  "timestamp": 1796269331.0935802
+}

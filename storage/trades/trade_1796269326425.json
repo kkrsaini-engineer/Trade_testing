@@ -1,0 +1,18 @@
+{
+  "symbol": "ABCAPITAL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 61,
+  "entry_price": 408.75,
+  "exit_price": 412.7,
+  "status": "CLOSED",
+  "realized_pnl": 144.16303294999977,
+  "realized_pnl_percent": 0.5781843202486581,
+  "max_profit_percent": 4.574926533830275,
+  "max_drawdown_percent": 1.162079510703364,
+  "regime": "BULL",
+  "confidence": 73.57,
+  "reasons": "Healthy risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 96.79 deducted",
+  "id": "trade_1796269326425",
+  "timestamp": 1796269326.425118
+}

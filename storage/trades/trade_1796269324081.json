@@ -1,0 +1,18 @@
+{
+  "symbol": "JAYBARMARU.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 188,
+  "entry_price": 132.8000030517578,
+  "exit_price": 132.83,
+  "status": "CLOSED",
+  "realized_pnl": -90.89079385949765,
+  "realized_pnl_percent": -0.3640524535808839,
+  "max_profit_percent": 0.5120426657793282,
+  "max_drawdown_percent": 0.9789179381653674,
+  "regime": "BULL",
+  "confidence": 69.93,
+  "reasons": "Below preferred risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 96.53 deducted",
+  "id": "trade_1796269324081",
+  "timestamp": 1796269324.0816371
+}

@@ -6,20 +6,34 @@
   "entry_price": 357.70001220703125,
   "buy_probability": 80.66,
   "buy_confidence": 71.04,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 64.61,
   "entry_reasons": [
     "Morning Executor: gap +0.00% (0.00x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'NUVOCO.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'NUVOCO.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-03",
+      "current_price": 357.7,
+      "current_pnl": -0.0008422851570344392,
+      "current_buy_confidence": 64.61,
+      "current_sell_confidence": 22.89,
+      "current_exit_score": 37.5,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796269211.0150309,
-  "updated_at": 1796269211.015031
+  "updated_at": 1796269349.5539942
 }

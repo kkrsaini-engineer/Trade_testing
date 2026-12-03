@@ -1,0 +1,18 @@
+{
+  "symbol": "THELEELA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 19,
+  "entry_price": 659.25,
+  "exit_price": 717.45,
+  "status": "CLOSED",
+  "realized_pnl": 2103.289392300001,
+  "realized_pnl_percent": 8.364649244955407,
+  "max_profit_percent": 10.428517254455821,
+  "max_drawdown_percent": 1.9795221843003343,
+  "regime": "BULL",
+  "confidence": 77.76,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 58.06 deducted",
+  "id": "trade_1796269344941",
+  "timestamp": 1796269344.9417021
+}

@@ -1,0 +1,18 @@
+{
+  "symbol": "MGEL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 727,
+  "entry_price": 17.190000534057617,
+  "exit_price": 18.17,
+  "status": "CLOSED",
+  "realized_pnl": 1905.4073395486823,
+  "realized_pnl_percent": 5.241942583232963,
+  "max_profit_percent": 15.066895785203485,
+  "max_drawdown_percent": 6.224547187792614,
+  "regime": "BULL",
+  "confidence": 74.03,
+  "reasons": "Excellent risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 57.37 deducted",
+  "id": "trade_1796269335699",
+  "timestamp": 1796269335.699105
+}

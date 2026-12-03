@@ -1,0 +1,18 @@
+{
+  "symbol": "GLENMARK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 1,
+  "entry_price": 2670.0,
+  "exit_price": 2912.4,
+  "status": "CLOSED",
+  "realized_pnl": 397.88009999999986,
+  "realized_pnl_percent": 8.145250426966296,
+  "max_profit_percent": 9.134827803136703,
+  "max_drawdown_percent": 2.614234038506554,
+  "regime": "BULL",
+  "confidence": 53.68,
+  "reasons": "Break-even stop activated.; Final profit target reached.; Excellent risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 24.92 deducted",
+  "id": "trade_1796269333410",
+  "timestamp": 1796269333.410681
+}

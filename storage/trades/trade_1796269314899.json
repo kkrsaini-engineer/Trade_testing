@@ -1,0 +1,18 @@
+{
+  "symbol": "MANKIND.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 9,
+  "entry_price": 2682.0,
+  "exit_price": 2723.1,
+  "status": "CLOSED",
+  "realized_pnl": 275.4832598999974,
+  "realized_pnl_percent": 1.1412845302013315,
+  "max_profit_percent": 2.733035048471297,
+  "max_drawdown_percent": 3.0014914243102164,
+  "regime": "BULL",
+  "confidence": 70.52,
+  "reasons": "Healthy risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 94.42 deducted",
+  "id": "trade_1796269314899",
+  "timestamp": 1796269314.8990679
+}

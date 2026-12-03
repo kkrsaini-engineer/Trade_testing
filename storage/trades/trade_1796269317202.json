@@ -1,0 +1,18 @@
+{
+  "symbol": "SUNPHARMA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 13,
+  "entry_price": 1892.300048828125,
+  "exit_price": 1895.5,
+  "status": "CLOSED",
+  "realized_pnl": -53.803135437743094,
+  "realized_pnl_percent": -0.21871281610668872,
+  "max_profit_percent": 4.106111566186002,
+  "max_drawdown_percent": 2.1561088503586894,
+  "regime": "BULL",
+  "confidence": 65.83,
+  "reasons": "Excellent risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'NaN values detected.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 95.40 deducted",
+  "id": "trade_1796269317202",
+  "timestamp": 1796269317.202324
+}
