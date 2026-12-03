@@ -1,0 +1,13 @@
+{
+  "id": "paper_WOCKPHARMA_NS_1796269184336",
+  "symbol": "WOCKPHARMA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 10,
+  "entry_price": 2395.10009765625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.48,
+  "reasons": "Morning Executor: gap +0.42% (0.11x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'WOCKPHARMA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269184.3377953
+}

@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 94745.29377352644,
-  "used_capital": 374193.5009326935,
-  "total_pnl": -25508.967676668897,
-  "total_pnl_percent": -5.10179353533378,
-  "exposure": 0.748387001865387,
+  "available_capital": 46112.991954678786,
+  "used_capital": 422825.80275154114,
+  "total_pnl": -25508.9676766689,
+  "total_pnl_percent": -5.101793535333781,
+  "exposure": 0.8456516055030823,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 475494.9727575932,
@@ -393,6 +393,44 @@
       "updated_at": 1796183370.4448373,
       "partial_taken": false,
       "stop_level": 494.62
+    },
+    "WOCKPHARMA.NS": {
+      "symbol": "WOCKPHARMA.NS",
+      "quantity": 10,
+      "entry_price": 2395.10009765625,
+      "current_price": 2395.10009765625,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 2395.10009765625,
+      "lowest_price": 2395.10009765625,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1796269184.3361778,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "NUVOCO.NS": {
+      "symbol": "NUVOCO.NS",
+      "quantity": 69,
+      "entry_price": 357.70001220703125,
+      "current_price": 357.70001220703125,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 357.70001220703125,
+      "lowest_price": 357.70001220703125,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1796269211.015005,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13101,5 +13139,5 @@
     "GRASIM.NS": "Basic Materials",
     "JAYBARMARU.NS": "Consumer Cyclical"
   },
-  "saved_at": 1796183407.1469305
+  "saved_at": 1796269211.0201023
 }

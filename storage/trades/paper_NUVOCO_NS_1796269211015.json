@@ -1,0 +1,13 @@
+{
+  "id": "paper_NUVOCO_NS_1796269211015",
+  "symbol": "NUVOCO.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 69,
+  "entry_price": 357.70001220703125,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 71.04,
+  "reasons": "Morning Executor: gap +0.00% (0.00x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'NUVOCO.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796269211.016645
+}
