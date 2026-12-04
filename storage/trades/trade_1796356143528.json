@@ -1,0 +1,18 @@
+{
+  "symbol": "FEDERALBNK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 69,
+  "entry_price": 362.0,
+  "exit_price": 349.58,
+  "status": "CLOSED",
+  "realized_pnl": -952.2200917800019,
+  "realized_pnl_percent": -3.8122351340379605,
+  "max_profit_percent": 4.433701657458567,
+  "max_drawdown_percent": 5.497235883006733,
+  "regime": "SIDEWAYS",
+  "confidence": 49.21,
+  "reasons": "Healthy risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 95.24 deducted",
+  "id": "trade_1796356143528",
+  "timestamp": 1796356143.5285454
+}

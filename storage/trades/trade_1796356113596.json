@@ -1,0 +1,18 @@
+{
+  "symbol": "SONACOMS.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 10,
+  "entry_price": 908.9500122070312,
+  "exit_price": 960.35,
+  "status": "OPEN",
+  "realized_pnl": 467.93792572351094,
+  "realized_pnl_percent": 5.148115071667207,
+  "max_profit_percent": 6.606522579515757,
+  "max_drawdown_percent": 3.4325333393498907,
+  "regime": "BULL",
+  "confidence": 66.73,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 46.06 deducted",
+  "id": "trade_1796356113596",
+  "timestamp": 1796356113.596681
+}

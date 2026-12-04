@@ -1,0 +1,18 @@
+{
+  "symbol": "AUROPHARMA.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 6,
+  "entry_price": 1813.0999755859375,
+  "exit_price": 1898.26,
+  "status": "OPEN",
+  "realized_pnl": 459.1276584917864,
+  "realized_pnl_percent": 4.220466463277539,
+  "max_profit_percent": 4.936298362981268,
+  "max_drawdown_percent": 1.693229914801236,
+  "regime": "BULL",
+  "confidence": 67.71,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 51.83 deducted",
+  "id": "trade_1796356104655",
+  "timestamp": 1796356104.655207
+}

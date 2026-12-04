@@ -1,12 +1,17 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "opening_balance": 44749.18069119932,
-  "total_capital_in_positions": 424877.83999999997,
-  "remaining_balance": 44749.18069119932,
-  "portfolio_value": 469627.0206911993,
-  "realized_pnl": -29834.420758996,
-  "portfolio_return_percent": -6.074595861760143,
+  "total_capital_in_positions": 376767.5300000001,
+  "remaining_balance": 89670.12615922053,
+  "portfolio_value": 466437.6561592206,
+  "realized_pnl": -32318.905290974766,
+  "portfolio_return_percent": -6.712468768155877,
   "opened_today": [],
-  "closed_today": [],
-  "open_positions_now": 19
+  "closed_today": [
+    {
+      "symbol": "FEDERALBNK.NS",
+      "pnl": -952.2200917800019
+    }
+  ],
+  "open_positions_now": 18
 }
