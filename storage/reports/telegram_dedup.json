@@ -1,15 +1,6 @@
 {
-  "2026-12-04": [
-    "paper_trading_started::2026-12-04::09:17:37.363870",
-    "monitoring_summary::2026-12-04::09:19:03.531404",
-    "holding_status::2026-12-04::part1::09:19:04.131116",
-    "holding_status::2026-12-04::part2::09:19:04.717525",
-    "holding_status::2026-12-04::part3::09:19:05.267046",
-    "portfolio_summary::2026-12-04::09:19:05.897258",
-    "analysis_summary::2026-12-04::09:19:07.194884",
-    "learning_summary::2026-12-04::09:19:10.304593",
-    "optimizer_recommendation::2026-12-04::09:19:11.099212",
-    "mi_summary::2026-12-04 09:28:19.637551",
-    "mi_summary::2026-12-04 16:15:21.025846"
+  "2026-12-05": [
+    "watchlist_symbol_unavailable::2026-12-04",
+    "scan_completed::2026-12-05::06:00:02.996468"
   ]
 }
