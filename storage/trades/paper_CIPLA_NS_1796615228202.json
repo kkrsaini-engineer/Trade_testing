@@ -1,0 +1,13 @@
+{
+  "id": "paper_CIPLA_NS_1796615228202",
+  "symbol": "CIPLA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 17,
+  "entry_price": 1468.300048828125,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.81,
+  "reasons": "Morning Executor: gap +0.29% (0.15x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'CIPLA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796615228.294095
+}

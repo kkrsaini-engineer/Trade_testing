@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 89670.12615922053,
-  "used_capital": 380018.0485153198,
+  "available_capital": 44964.22503617365,
+  "used_capital": 424723.9496383667,
   "total_pnl": -32318.905290974766,
   "total_pnl_percent": -6.463781058194954,
-  "exposure": 0.7600360970306397,
+  "exposure": 0.8494478992767334,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 470165.579241004,
@@ -355,6 +355,44 @@
       "updated_at": 1796356110.6057436,
       "partial_taken": false,
       "stop_level": 94.02
+    },
+    "CIPLA.NS": {
+      "symbol": "CIPLA.NS",
+      "quantity": 17,
+      "entry_price": 1468.300048828125,
+      "current_price": 1468.300048828125,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 1468.300048828125,
+      "lowest_price": 1468.300048828125,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1796615228.2020104,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "CONCOR.NS": {
+      "symbol": "CONCOR.NS",
+      "quantity": 48,
+      "entry_price": 411.3500061035156,
+      "current_price": 411.3500061035156,
+      "direction": "SELL",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 411.3500061035156,
+      "lowest_price": 411.3500061035156,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1796615253.5046878,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13294,5 +13332,5 @@
     "SBIN.NS": "Financial Services",
     "IDFCFIRSTB.NS": "Financial Services"
   },
-  "saved_at": 1796356145.8403878
+  "saved_at": 1796615253.5080316
 }

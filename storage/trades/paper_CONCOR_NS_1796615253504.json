@@ -1,0 +1,13 @@
+{
+  "id": "paper_CONCOR_NS_1796615253504",
+  "symbol": "CONCOR.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 48,
+  "entry_price": 411.3500061035156,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 70.91,
+  "reasons": "Morning Executor: gap +0.94% (0.35x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'CONCOR.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796615253.5062168
+}
