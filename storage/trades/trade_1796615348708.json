@@ -1,0 +1,18 @@
+{
+  "symbol": "RALLIS.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 66,
+  "entry_price": 188.00999450683594,
+  "exit_price": 180.66,
+  "status": "OPEN",
+  "realized_pnl": 445.86381742913557,
+  "realized_pnl_percent": 3.5931666308539287,
+  "max_profit_percent": 3.941273666199107,
+  "max_drawdown_percent": 2.281798133218866,
+  "regime": "BEAR",
+  "confidence": 72.64,
+  "reasons": "Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 39.24 deducted",
+  "id": "trade_1796615348708",
+  "timestamp": 1796615348.7080762
+}

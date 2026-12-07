@@ -1,0 +1,18 @@
+{
+  "symbol": "AARTIPHARM.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 12,
+  "entry_price": 1028.0,
+  "exit_price": 1116.05,
+  "status": "OPEN",
+  "realized_pnl": 999.2232845999988,
+  "realized_pnl_percent": 8.10005905155641,
+  "max_profit_percent": 12.062256809338521,
+  "max_drawdown_percent": 2.140077821011673,
+  "regime": "BULL",
+  "confidence": 59.62,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 57.38 deducted",
+  "id": "trade_1796615396479",
+  "timestamp": 1796615396.4793386
+}

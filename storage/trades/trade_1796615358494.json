@@ -1,0 +1,18 @@
+{
+  "symbol": "CUB.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 105,
+  "entry_price": 236.6999969482422,
+  "exit_price": 218.34,
+  "status": "CLOSED",
+  "realized_pnl": -2020.9898928242162,
+  "realized_pnl_percent": -8.131610915487592,
+  "max_profit_percent": 0.8491803090578481,
+  "max_drawdown_percent": 11.009716051788601,
+  "regime": "SIDEWAYS",
+  "confidence": 45.47,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 93.19 deducted",
+  "id": "trade_1796615358494",
+  "timestamp": 1796615358.4949608
+}

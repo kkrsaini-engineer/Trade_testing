@@ -1,0 +1,18 @@
+{
+  "symbol": "INDIANB.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 26,
+  "entry_price": 940.0,
+  "exit_price": 899.75,
+  "status": "CLOSED",
+  "realized_pnl": -1139.7117565000012,
+  "realized_pnl_percent": -4.663305059328974,
+  "max_profit_percent": 2.60106512840758,
+  "max_drawdown_percent": 4.361702127659575,
+  "regime": "BULL",
+  "confidence": 52.15,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 93.21 deducted",
+  "id": "trade_1796615342354",
+  "timestamp": 1796615342.3542001
+}

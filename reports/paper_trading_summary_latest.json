@@ -1,17 +1,25 @@
 {
-  "date": "2026-12-04",
-  "opening_balance": 44749.18069119932,
-  "total_capital_in_positions": 376767.5300000001,
-  "remaining_balance": 89670.12615922053,
-  "portfolio_value": 466437.6561592206,
-  "realized_pnl": -32318.905290974766,
-  "portfolio_return_percent": -6.712468768155877,
+  "date": "2026-12-07",
+  "opening_balance": 44964.22503617365,
+  "total_capital_in_positions": 319794.78,
+  "remaining_balance": 151962.14391771494,
+  "portfolio_value": 471756.923917715,
+  "realized_pnl": -27797.036221445196,
+  "portfolio_return_percent": -5.648615216457006,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "FEDERALBNK.NS",
-      "pnl": -952.2200917800019
+      "symbol": "INDIANB.NS",
+      "pnl": -1139.7117565000012
+    },
+    {
+      "symbol": "CUB.NS",
+      "pnl": -2020.9898928242162
+    },
+    {
+      "symbol": "OBEROIRLTY.NS",
+      "pnl": -1357.6167291600013
     }
   ],
-  "open_positions_now": 18
+  "open_positions_now": 17
 }

@@ -1,0 +1,18 @@
+{
+  "symbol": "OBEROIRLTY.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 12,
+  "entry_price": 1964.0,
+  "exit_price": 1858.37,
+  "status": "CLOSED",
+  "realized_pnl": -1357.6167291600013,
+  "realized_pnl_percent": -5.76042400356416,
+  "max_profit_percent": 0.3105906313645575,
+  "max_drawdown_percent": 5.473523421588595,
+  "regime": "BULL",
+  "confidence": 72.18,
+  "reasons": "Below preferred risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 90.06 deducted",
+  "id": "trade_1796615393360",
+  "timestamp": 1796615393.360231
+}

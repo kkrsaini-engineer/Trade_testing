@@ -6,20 +6,34 @@
   "entry_price": 411.3500061035156,
   "buy_probability": 85.36,
   "buy_confidence": 70.91,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 56.22,
   "entry_reasons": [
     "Morning Executor: gap +0.94% (0.35x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'CONCOR.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'CONCOR.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-07",
+      "current_price": 413.4,
+      "current_pnl": -98.39970703124891,
+      "current_buy_confidence": 28.68,
+      "current_sell_confidence": 56.22,
+      "current_exit_score": 57.1,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796615253.504709,
-  "updated_at": 1796615253.504709
+  "updated_at": 1796615368.035447
 }
