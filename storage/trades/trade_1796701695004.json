@@ -1,0 +1,18 @@
+{
+  "symbol": "IDFCFIRSTB.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 284,
+  "entry_price": 87.75,
+  "exit_price": 83.4,
+  "status": "CLOSED",
+  "realized_pnl": -1329.8737073999994,
+  "realized_pnl_percent": -5.336357719995182,
+  "max_profit_percent": 1.025642764534366,
+  "max_drawdown_percent": 5.846150716145834,
+  "regime": "BULL",
+  "confidence": 56.68,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 94.47 deducted",
+  "id": "trade_1796701695004",
+  "timestamp": 1796701695.0048845
+}
