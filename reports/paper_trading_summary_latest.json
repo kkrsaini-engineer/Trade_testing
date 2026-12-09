@@ -1,17 +1,12 @@
 {
-  "date": "2026-12-08",
-  "opening_balance": 151962.14391771494,
-  "total_capital_in_positions": 279478.70999999996,
-  "remaining_balance": 194384.74628447014,
-  "portfolio_value": 473863.4562844701,
-  "realized_pnl": -25389.78385469003,
-  "portfolio_return_percent": -5.22730874310598,
+  "date": "2026-12-09",
+  "opening_balance": 194384.74628447014,
+  "total_capital_in_positions": 275868.08999999997,
+  "remaining_balance": 197356.17130483506,
+  "portfolio_value": 473224.26130483503,
+  "realized_pnl": -25404.498834325084,
+  "portfolio_return_percent": -5.355147739032994,
   "opened_today": [],
-  "closed_today": [
-    {
-      "symbol": "IDFCFIRSTB.NS",
-      "pnl": -1329.8737073999994
-    }
-  ],
+  "closed_today": [],
   "open_positions_now": 16
 }

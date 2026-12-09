@@ -4,6 +4,15 @@
     "watchlist_symbol_unavailable::2026-12-09",
     "bhavcopy_status::2026-12-09",
     "scan_completed::2026-12-09::08:35:24.722437",
-    "morning_exec_stale::2026-12-09"
+    "morning_exec_stale::2026-12-09",
+    "paper_trading_started::2026-12-09::09:17:40.266309",
+    "monitoring_summary::2026-12-09::09:19:01.284620",
+    "holding_status::2026-12-09::part1::09:19:01.837205",
+    "holding_status::2026-12-09::part2::09:19:02.354746",
+    "holding_status::2026-12-09::part3::09:19:02.892260",
+    "portfolio_summary::2026-12-09::09:19:03.442841",
+    "analysis_summary::2026-12-09::09:19:04.682824",
+    "learning_summary::2026-12-09::09:19:07.778402",
+    "optimizer_recommendation::2026-12-09::09:19:08.593707"
   ]
 }
