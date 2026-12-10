@@ -1,0 +1,13 @@
+{
+  "id": "paper_OBEROIRLTY_NS_1796874521275",
+  "symbol": "OBEROIRLTY.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 13,
+  "entry_price": 1884.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 75.96,
+  "reasons": "Morning Executor: gap -1.36% (0.46x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'OBEROIRLTY.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874521.2766037
+}

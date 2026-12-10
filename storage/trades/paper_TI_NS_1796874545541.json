@@ -1,0 +1,13 @@
+{
+  "id": "paper_TI_NS_1796874545541",
+  "symbol": "TI.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 43,
+  "entry_price": 571.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 74.34,
+  "reasons": "Morning Executor: gap +0.03% (0.01x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'TI.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796874545.5432842
+}
