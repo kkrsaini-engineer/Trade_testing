@@ -1,0 +1,18 @@
+{
+  "symbol": "PARAS.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 2,
+  "entry_price": 1430.699951171875,
+  "exit_price": 1551.5,
+  "status": "OPEN",
+  "realized_pnl": 1553.5013538895328,
+  "realized_pnl_percent": 7.550908072800897,
+  "max_profit_percent": 14.552322663578234,
+  "max_drawdown_percent": 2.1388115349324854,
+  "regime": "BULL",
+  "confidence": 53.69,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; High market volatility.; High market volatility.; costs Rs 25.54 deducted",
+  "id": "trade_1796874669834",
+  "timestamp": 1796874669.8347588
+}

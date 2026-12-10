@@ -1,0 +1,18 @@
+{
+  "symbol": "MAHABANK.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 118,
+  "entry_price": 99.98999786376953,
+  "exit_price": 106.54,
+  "status": "OPEN",
+  "realized_pnl": 717.6941684409514,
+  "realized_pnl_percent": 6.082762376017997,
+  "max_profit_percent": 6.580660037636515,
+  "max_drawdown_percent": 2.960295177229107,
+  "regime": "BULL",
+  "confidence": 74.57,
+  "reasons": "Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 55.21 deducted",
+  "id": "trade_1796874638241",
+  "timestamp": 1796874638.241073
+}

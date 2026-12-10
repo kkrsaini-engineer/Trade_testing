@@ -168,16 +168,16 @@
     "rejected_by_insufficient_history": 0,
     "rejected_by_other": 0,
     "other_reasons_breakdown": {},
-    "executed": 0
+    "executed": 6
   },
   "execution_summary": {
     "buy_generated": 268,
-    "buy_executed": 0,
-    "buy_rejected": 268,
+    "buy_executed": 6,
+    "buy_rejected": 262,
     "reasons": {
       "Not Attempted (ranked below daily candidate limit)": 168,
       "Liquidity": 48,
-      "Other": 32,
+      "Other": 26,
       "Risk Engine (execution stage)": 18,
       "Capital / Portfolio Rules": 2
     }
