@@ -1,0 +1,13 @@
+{
+  "id": "paper_GAIL_NS_1796960822757",
+  "symbol": "GAIL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 104,
+  "entry_price": 201.02000427246094,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 76.62,
+  "reasons": "Morning Executor: gap +0.15% (0.07x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'GAIL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1796960822.80356
+}

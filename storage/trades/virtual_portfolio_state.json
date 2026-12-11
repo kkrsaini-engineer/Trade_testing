@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 64446.34567137831,
-  "used_capital": 404035.0719947815,
-  "total_pnl": -25239.994467781842,
-  "total_pnl_percent": -5.047998893556368,
-  "exposure": 0.808070143989563,
+  "available_capital": 43540.26522704237,
+  "used_capital": 424941.15243911743,
+  "total_pnl": -25239.99446778185,
+  "total_pnl_percent": -5.04799889355637,
+  "exposure": 0.8498823048782349,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 474595.50116567494,
@@ -431,6 +431,25 @@
       "updated_at": 1796874641.2605627,
       "partial_taken": false,
       "stop_level": 528.38
+    },
+    "GAIL.NS": {
+      "symbol": "GAIL.NS",
+      "quantity": 104,
+      "entry_price": 201.02000427246094,
+      "current_price": 201.02000427246094,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 201.02000427246094,
+      "lowest_price": 201.02000427246094,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1796960822.757747,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13447,5 +13466,5 @@
     "IDFCFIRSTB.NS": "Financial Services",
     "TI.NS": "Consumer Defensive"
   },
-  "saved_at": 1796874698.2236686
+  "saved_at": 1796960822.805758
 }
