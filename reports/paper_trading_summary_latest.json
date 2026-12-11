@@ -1,12 +1,17 @@
 {
-  "date": "2026-12-10",
-  "opening_balance": 48852.37017644761,
-  "total_capital_in_positions": 409038.18000000005,
-  "remaining_balance": 64446.34567137831,
-  "portfolio_value": 473484.52567137836,
-  "realized_pnl": -25239.994467781842,
-  "portfolio_return_percent": -5.303094865724328,
+  "date": "2026-12-11",
+  "opening_balance": 43540.26522704237,
+  "total_capital_in_positions": 410443.95000000007,
+  "remaining_balance": 57836.2875627224,
+  "portfolio_value": 468280.23756272247,
+  "realized_pnl": -29369.682576437768,
+  "portfolio_return_percent": -6.343952487455507,
   "opened_today": [],
-  "closed_today": [],
+  "closed_today": [
+    {
+      "symbol": "AARTIPHARM.NS",
+      "pnl": 2959.2456202799995
+    }
+  ],
   "open_positions_now": 22
 }

@@ -123,16 +123,29 @@
         "High market volatility.",
         "High market volatility."
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "current_price": 1503.8,
+      "current_pnl": 73.10004882812495,
+      "current_buy_confidence": 60.99,
+      "current_sell_confidence": 24.87,
+      "current_exit_score": 55.73,
+      "recommendation": "HOLD",
+      "notes": [
+        "Excellent risk/reward profile.",
+        "Continue holding position."
+      ]
     }
   ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 8,
+  "holding_days": 9,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1796183230.5842493,
-  "updated_at": 1796874669.8330603
+  "updated_at": 1796960909.6537554
 }

@@ -1,11 +1,11 @@
 {
-  "timestamp": 1796874701.259962,
-  "closed_trades_observed": 326,
+  "timestamp": 1796960982.9346824,
+  "closed_trades_observed": 327,
   "sector_performance": {
     "Healthcare": {
-      "trades": 29,
-      "wins": 11,
-      "win_rate": 37.93
+      "trades": 30,
+      "wins": 12,
+      "win_rate": 40.0
     },
     "Technology": {
       "trades": 18,
@@ -60,9 +60,9 @@
   },
   "regime_performance": {
     "BULL": {
-      "trades": 214,
-      "wins": 108,
-      "win_rate": 50.47
+      "trades": 215,
+      "wins": 109,
+      "win_rate": 50.7
     },
     "SIDEWAYS": {
       "trades": 87,
@@ -77,83 +77,83 @@
   },
   "news_effectiveness": {
     "with_news_win_rate": null,
-    "without_news_win_rate": 41.41,
+    "without_news_win_rate": 41.59,
     "with_news_trades": 0,
-    "without_news_trades": 326
+    "without_news_trades": 327
   },
   "fundamental_effectiveness": {
-    "strong_fundamentals_win_rate": 41.98,
+    "strong_fundamentals_win_rate": 42.33,
     "weak_fundamentals_win_rate": 40.85
   },
   "technical_effectiveness": {
-    "high_technical_win_rate": 52.94,
-    "low_technical_win_rate": 40.07,
-    "high_technical_trades": 34,
-    "low_technical_trades": 292
+    "high_technical_win_rate": 42.11,
+    "low_technical_win_rate": 41.56,
+    "high_technical_trades": 19,
+    "low_technical_trades": 308
   },
   "rule_effectiveness": {
     "accumulation": {
-      "win_rate_when_passed": 41.46,
-      "win_rate_when_failed": 37.93,
-      "sample_passed": 123,
-      "sample_failed": 174,
-      "differential": 3.53
+      "win_rate_when_passed": 44.25,
+      "win_rate_when_failed": 36.76,
+      "sample_passed": 113,
+      "sample_failed": 185,
+      "differential": 7.49
     },
     "adx": {
-      "win_rate_when_passed": 46.15,
-      "win_rate_when_failed": 37.7,
-      "sample_passed": 143,
-      "sample_failed": 183,
-      "differential": 8.45
+      "win_rate_when_passed": 46.94,
+      "win_rate_when_failed": 37.22,
+      "sample_passed": 147,
+      "sample_failed": 180,
+      "differential": 9.72
     },
     "atr_filter": {
-      "win_rate_when_passed": 41.94,
-      "win_rate_when_failed": 31.25,
-      "sample_passed": 310,
-      "sample_failed": 16,
-      "differential": 10.69
+      "win_rate_when_passed": 41.72,
+      "win_rate_when_failed": 38.46,
+      "sample_passed": 314,
+      "sample_failed": 13,
+      "differential": 3.26
     },
     "bollinger": {
-      "win_rate_when_passed": 45.64,
-      "win_rate_when_failed": 35.11,
-      "sample_passed": 195,
-      "sample_failed": 131,
-      "differential": 10.53
+      "win_rate_when_passed": 45.32,
+      "win_rate_when_failed": 35.48,
+      "sample_passed": 203,
+      "sample_failed": 124,
+      "differential": 9.84
     },
     "breadth": {
       "win_rate_when_passed": null,
-      "win_rate_when_failed": 41.41,
+      "win_rate_when_failed": 41.59,
       "sample_passed": 0,
-      "sample_failed": 326,
+      "sample_failed": 327,
       "differential": null
     },
     "breakdown": {
       "win_rate_when_passed": 100.0,
-      "win_rate_when_failed": 59.26,
-      "sample_passed": 2,
-      "sample_failed": 27,
-      "differential": 40.74
+      "win_rate_when_failed": 60.71,
+      "sample_passed": 1,
+      "sample_failed": 28,
+      "differential": 39.29
     },
     "breakout": {
-      "win_rate_when_passed": 44.44,
-      "win_rate_when_failed": 38.49,
-      "sample_passed": 45,
-      "sample_failed": 252,
-      "differential": 5.95
+      "win_rate_when_passed": 39.13,
+      "win_rate_when_failed": 39.64,
+      "sample_passed": 23,
+      "sample_failed": 275,
+      "differential": -0.51
     },
     "cci": {
-      "win_rate_when_passed": 49.52,
-      "win_rate_when_failed": 37.56,
-      "sample_passed": 105,
-      "sample_failed": 221,
-      "differential": 11.96
+      "win_rate_when_passed": 44.9,
+      "win_rate_when_failed": 40.17,
+      "sample_passed": 98,
+      "sample_failed": 229,
+      "differential": 4.73
     },
     "cmf": {
-      "win_rate_when_passed": 39.46,
-      "win_rate_when_failed": 43.02,
-      "sample_passed": 147,
-      "sample_failed": 179,
-      "differential": -3.56
+      "win_rate_when_passed": 43.75,
+      "win_rate_when_failed": 39.89,
+      "sample_passed": 144,
+      "sample_failed": 183,
+      "differential": 3.86
     },
     "confirmed_breakdown": {
       "win_rate_when_passed": 100.0,
@@ -163,39 +163,39 @@
       "differential": 39.29
     },
     "confirmed_breakout": {
-      "win_rate_when_passed": 38.1,
-      "win_rate_when_failed": 39.49,
-      "sample_passed": 21,
-      "sample_failed": 276,
-      "differential": -1.39
+      "win_rate_when_passed": 66.67,
+      "win_rate_when_failed": 39.32,
+      "sample_passed": 3,
+      "sample_failed": 295,
+      "differential": 27.35
     },
     "distribution": {
-      "win_rate_when_passed": 50.0,
+      "win_rate_when_passed": 54.55,
       "win_rate_when_failed": 66.67,
-      "sample_passed": 8,
-      "sample_failed": 21,
-      "differential": -16.67
+      "sample_passed": 11,
+      "sample_failed": 18,
+      "differential": -12.12
     },
     "donchian": {
-      "win_rate_when_passed": 44.67,
-      "win_rate_when_failed": 36.43,
-      "sample_passed": 197,
-      "sample_failed": 129,
-      "differential": 8.24
+      "win_rate_when_passed": 45.88,
+      "win_rate_when_failed": 35.34,
+      "sample_passed": 194,
+      "sample_failed": 133,
+      "differential": 10.54
     },
     "ema_alignment": {
-      "win_rate_when_passed": 44.38,
-      "win_rate_when_failed": 37.84,
-      "sample_passed": 178,
+      "win_rate_when_passed": 45.25,
+      "win_rate_when_failed": 37.16,
+      "sample_passed": 179,
       "sample_failed": 148,
-      "differential": 6.54
+      "differential": 8.09
     },
     "ema_fresh_cross": {
       "win_rate_when_passed": 50.0,
-      "win_rate_when_failed": 41.19,
-      "sample_passed": 8,
-      "sample_failed": 318,
-      "differential": 8.81
+      "win_rate_when_failed": 41.43,
+      "sample_passed": 6,
+      "sample_failed": 321,
+      "differential": 8.57
     },
     "failed_breakout": {
       "win_rate_when_passed": null,
@@ -205,207 +205,207 @@
       "differential": null
     },
     "fundamental": {
-      "win_rate_when_passed": 41.26,
+      "win_rate_when_passed": 41.55,
       "win_rate_when_failed": 41.67,
-      "sample_passed": 206,
+      "sample_passed": 207,
       "sample_failed": 120,
-      "differential": -0.41
+      "differential": -0.12
     },
     "gap_day": {
-      "win_rate_when_passed": 42.66,
-      "win_rate_when_failed": 32.5,
-      "sample_passed": 286,
-      "sample_failed": 40,
-      "differential": 10.16
+      "win_rate_when_passed": 42.23,
+      "win_rate_when_failed": 39.47,
+      "sample_passed": 251,
+      "sample_failed": 76,
+      "differential": 2.76
     },
     "macd_cross": {
-      "win_rate_when_passed": 44.21,
-      "win_rate_when_failed": 37.5,
-      "sample_passed": 190,
-      "sample_failed": 136,
-      "differential": 6.71
+      "win_rate_when_passed": 42.93,
+      "win_rate_when_failed": 39.34,
+      "sample_passed": 205,
+      "sample_failed": 122,
+      "differential": 3.59
     },
     "market_score": {
-      "win_rate_when_passed": 46.03,
-      "win_rate_when_failed": 35.04,
-      "sample_passed": 189,
-      "sample_failed": 137,
-      "differential": 10.99
+      "win_rate_when_passed": 44.71,
+      "win_rate_when_failed": 38.22,
+      "sample_passed": 170,
+      "sample_failed": 157,
+      "differential": 6.49
     },
     "market_trend": {
-      "win_rate_when_passed": 46.03,
-      "win_rate_when_failed": 35.04,
-      "sample_passed": 189,
-      "sample_failed": 137,
-      "differential": 10.99
+      "win_rate_when_passed": 44.71,
+      "win_rate_when_failed": 38.22,
+      "sample_passed": 170,
+      "sample_failed": 157,
+      "differential": 6.49
     },
     "mfi": {
-      "win_rate_when_passed": 46.2,
-      "win_rate_when_failed": 36.9,
-      "sample_passed": 158,
-      "sample_failed": 168,
-      "differential": 9.3
+      "win_rate_when_passed": 45.66,
+      "win_rate_when_failed": 37.01,
+      "sample_passed": 173,
+      "sample_failed": 154,
+      "differential": 8.65
     },
     "news": {
       "win_rate_when_passed": null,
-      "win_rate_when_failed": 41.41,
+      "win_rate_when_failed": 41.59,
       "sample_passed": 0,
-      "sample_failed": 326,
+      "sample_failed": 327,
       "differential": null
     },
     "not_overextended": {
-      "win_rate_when_passed": 41.82,
-      "win_rate_when_failed": 25.0,
-      "sample_passed": 318,
-      "sample_failed": 8,
-      "differential": 16.82
+      "win_rate_when_passed": 41.41,
+      "win_rate_when_failed": 100.0,
+      "sample_passed": 326,
+      "sample_failed": 1,
+      "differential": -58.59
     },
     "not_stale_entry": {
-      "win_rate_when_passed": 40.53,
-      "win_rate_when_failed": 52.0,
-      "sample_passed": 301,
-      "sample_failed": 25,
-      "differential": -11.47
+      "win_rate_when_passed": 42.02,
+      "win_rate_when_failed": 35.0,
+      "sample_passed": 307,
+      "sample_failed": 20,
+      "differential": 7.02
     },
     "obv": {
-      "win_rate_when_passed": 44.55,
-      "win_rate_when_failed": 35.65,
-      "sample_passed": 211,
-      "sample_failed": 115,
-      "differential": 8.9
+      "win_rate_when_passed": 45.33,
+      "win_rate_when_failed": 34.51,
+      "sample_passed": 214,
+      "sample_failed": 113,
+      "differential": 10.82
     },
     "pivot": {
-      "win_rate_when_passed": 42.44,
-      "win_rate_when_failed": 39.67,
-      "sample_passed": 205,
-      "sample_failed": 121,
-      "differential": 2.77
+      "win_rate_when_passed": 39.73,
+      "win_rate_when_failed": 43.09,
+      "sample_passed": 146,
+      "sample_failed": 181,
+      "differential": -3.36
     },
     "price_above_ema20": {
-      "win_rate_when_passed": 43.32,
-      "win_rate_when_failed": 32.73,
-      "sample_passed": 187,
-      "sample_failed": 110,
-      "differential": 10.59
+      "win_rate_when_passed": 44.02,
+      "win_rate_when_failed": 32.46,
+      "sample_passed": 184,
+      "sample_failed": 114,
+      "differential": 11.56
     },
     "price_above_vwap": {
-      "win_rate_when_passed": 41.28,
-      "win_rate_when_failed": 34.18,
-      "sample_passed": 218,
-      "sample_failed": 79,
-      "differential": 7.1
+      "win_rate_when_passed": 41.67,
+      "win_rate_when_failed": 34.15,
+      "sample_passed": 216,
+      "sample_failed": 82,
+      "differential": 7.52
     },
     "price_below_ema20": {
-      "win_rate_when_passed": 66.67,
-      "win_rate_when_failed": 58.82,
-      "sample_passed": 12,
-      "sample_failed": 17,
-      "differential": 7.85
+      "win_rate_when_passed": 64.29,
+      "win_rate_when_failed": 60.0,
+      "sample_passed": 14,
+      "sample_failed": 15,
+      "differential": 4.29
     },
     "price_below_vwap": {
-      "win_rate_when_passed": 58.82,
-      "win_rate_when_failed": 66.67,
+      "win_rate_when_passed": 64.71,
+      "win_rate_when_failed": 58.33,
       "sample_passed": 17,
       "sample_failed": 12,
-      "differential": -7.85
+      "differential": 6.38
     },
     "pullback": {
-      "win_rate_when_passed": 33.33,
-      "win_rate_when_failed": 40.56,
-      "sample_passed": 48,
-      "sample_failed": 249,
-      "differential": -7.23
+      "win_rate_when_passed": 34.62,
+      "win_rate_when_failed": 40.07,
+      "sample_passed": 26,
+      "sample_failed": 272,
+      "differential": -5.45
     },
     "pullback_entry": {
-      "win_rate_when_passed": 39.13,
-      "win_rate_when_failed": 41.79,
-      "sample_passed": 46,
-      "sample_failed": 280,
-      "differential": -2.66
+      "win_rate_when_passed": 38.46,
+      "win_rate_when_failed": 41.72,
+      "sample_passed": 13,
+      "sample_failed": 314,
+      "differential": -3.26
     },
     "roc": {
-      "win_rate_when_passed": 45.36,
-      "win_rate_when_failed": 35.61,
-      "sample_passed": 194,
-      "sample_failed": 132,
-      "differential": 9.75
-    },
-    "rsi": {
-      "win_rate_when_passed": 46.9,
-      "win_rate_when_failed": 38.5,
-      "sample_passed": 113,
-      "sample_failed": 213,
+      "win_rate_when_passed": 44.44,
+      "win_rate_when_failed": 36.04,
+      "sample_passed": 216,
+      "sample_failed": 111,
       "differential": 8.4
     },
+    "rsi": {
+      "win_rate_when_passed": 48.67,
+      "win_rate_when_failed": 37.85,
+      "sample_passed": 113,
+      "sample_failed": 214,
+      "differential": 10.82
+    },
     "rsi_fresh_cross": {
-      "win_rate_when_passed": 36.0,
-      "win_rate_when_failed": 41.86,
-      "sample_passed": 25,
-      "sample_failed": 301,
-      "differential": -5.86
+      "win_rate_when_passed": 30.0,
+      "win_rate_when_failed": 41.96,
+      "sample_passed": 10,
+      "sample_failed": 317,
+      "differential": -11.96
     },
     "sector": {
       "win_rate_when_passed": null,
-      "win_rate_when_failed": 41.41,
+      "win_rate_when_failed": 41.59,
       "sample_passed": 0,
-      "sample_failed": 326,
+      "sample_failed": 327,
       "differential": null
     },
     "sma_alignment": {
-      "win_rate_when_passed": 43.64,
-      "win_rate_when_failed": 39.13,
-      "sample_passed": 165,
-      "sample_failed": 161,
-      "differential": 4.51
+      "win_rate_when_passed": 43.56,
+      "win_rate_when_failed": 39.63,
+      "sample_passed": 163,
+      "sample_failed": 164,
+      "differential": 3.93
     },
     "squeeze_breakout": {
       "win_rate_when_passed": null,
-      "win_rate_when_failed": 41.41,
+      "win_rate_when_failed": 41.59,
       "sample_passed": 0,
-      "sample_failed": 326,
+      "sample_failed": 327,
       "differential": null
     },
     "stochastic": {
-      "win_rate_when_passed": 41.33,
-      "win_rate_when_failed": 41.54,
-      "sample_passed": 196,
-      "sample_failed": 130,
-      "differential": -0.21
+      "win_rate_when_passed": 41.91,
+      "win_rate_when_failed": 41.36,
+      "sample_passed": 136,
+      "sample_failed": 191,
+      "differential": 0.55
     },
     "supertrend": {
-      "win_rate_when_passed": 44.75,
-      "win_rate_when_failed": 37.24,
-      "sample_passed": 181,
-      "sample_failed": 145,
-      "differential": 7.51
+      "win_rate_when_passed": 45.7,
+      "win_rate_when_failed": 36.17,
+      "sample_passed": 186,
+      "sample_failed": 141,
+      "differential": 9.53
     },
     "volatility": {
-      "win_rate_when_passed": 41.38,
-      "win_rate_when_failed": 42.86,
-      "sample_passed": 319,
-      "sample_failed": 7,
-      "differential": -1.48
+      "win_rate_when_passed": 41.3,
+      "win_rate_when_failed": 60.0,
+      "sample_passed": 322,
+      "sample_failed": 5,
+      "differential": -18.7
     },
     "volume": {
-      "win_rate_when_passed": 39.22,
-      "win_rate_when_failed": 42.41,
-      "sample_passed": 102,
-      "sample_failed": 224,
-      "differential": -3.19
+      "win_rate_when_passed": 45.95,
+      "win_rate_when_failed": 41.03,
+      "sample_passed": 37,
+      "sample_failed": 290,
+      "differential": 4.92
     },
     "volume_spike": {
-      "win_rate_when_passed": 38.71,
-      "win_rate_when_failed": 42.05,
-      "sample_passed": 62,
-      "sample_failed": 264,
-      "differential": -3.34
+      "win_rate_when_passed": 54.55,
+      "win_rate_when_failed": 41.14,
+      "sample_passed": 11,
+      "sample_failed": 316,
+      "differential": 13.41
     },
     "williams_r": {
-      "win_rate_when_passed": 44.06,
-      "win_rate_when_failed": 37.1,
-      "sample_passed": 202,
-      "sample_failed": 124,
-      "differential": 6.96
+      "win_rate_when_passed": 43.84,
+      "win_rate_when_failed": 37.04,
+      "sample_passed": 219,
+      "sample_failed": 108,
+      "differential": 6.8
     }
   },
   "redundant_rule_pairs": [
@@ -452,264 +452,300 @@
       "sample_size": 9560
     },
     {
+      "rule_a": "confirmed_breakout",
+      "rule_b": "squeeze_breakout",
+      "agreement_rate": 97.96,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "confirmed_breakout",
+      "rule_b": "breadth",
+      "agreement_rate": 97.95,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "confirmed_breakout",
+      "rule_b": "sector",
+      "agreement_rate": 97.95,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "confirmed_breakout",
+      "rule_b": "news",
+      "agreement_rate": 97.95,
+      "sample_size": 9560
+    },
+    {
       "rule_a": "breakout",
       "rule_b": "confirmed_breakout",
-      "agreement_rate": 97.87,
+      "agreement_rate": 97.8,
       "sample_size": 9560
     },
     {
       "rule_a": "not_overextended",
       "rule_b": "not_stale_entry",
-      "agreement_rate": 97.81,
+      "agreement_rate": 97.7,
       "sample_size": 9560
     },
     {
-      "rule_a": "confirmed_breakout",
-      "rule_b": "squeeze_breakout",
-      "agreement_rate": 97.8,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "confirmed_breakout",
+      "rule_a": "ema_fresh_cross",
       "rule_b": "breadth",
-      "agreement_rate": 97.79,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "confirmed_breakout",
-      "rule_b": "sector",
-      "agreement_rate": 97.79,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "confirmed_breakout",
-      "rule_b": "news",
-      "agreement_rate": 97.79,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "not_overextended",
-      "rule_b": "volatility",
       "agreement_rate": 97.13,
       "sample_size": 9560
     },
     {
       "rule_a": "ema_fresh_cross",
-      "rule_b": "breadth",
-      "agreement_rate": 97.06,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "ema_fresh_cross",
       "rule_b": "sector",
-      "agreement_rate": 97.06,
+      "agreement_rate": 97.13,
       "sample_size": 9560
     },
     {
       "rule_a": "ema_fresh_cross",
       "rule_b": "news",
-      "agreement_rate": 97.06,
+      "agreement_rate": 97.13,
       "sample_size": 9560
     },
     {
       "rule_a": "ema_fresh_cross",
       "rule_b": "squeeze_breakout",
-      "agreement_rate": 97.05,
+      "agreement_rate": 97.12,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "not_overextended",
+      "rule_b": "volatility",
+      "agreement_rate": 97.07,
       "sample_size": 9560
     },
     {
       "rule_a": "squeeze_breakout",
       "rule_b": "pullback_entry",
-      "agreement_rate": 96.23,
+      "agreement_rate": 96.26,
       "sample_size": 9560
     },
     {
       "rule_a": "pullback_entry",
       "rule_b": "breadth",
-      "agreement_rate": 96.22,
+      "agreement_rate": 96.24,
       "sample_size": 9560
     },
     {
       "rule_a": "pullback_entry",
       "rule_b": "sector",
-      "agreement_rate": 96.22,
+      "agreement_rate": 96.24,
       "sample_size": 9560
     },
     {
       "rule_a": "pullback_entry",
       "rule_b": "news",
-      "agreement_rate": 96.22,
+      "agreement_rate": 96.24,
       "sample_size": 9560
     },
     {
       "rule_a": "breakout",
       "rule_b": "squeeze_breakout",
-      "agreement_rate": 95.67,
+      "agreement_rate": 95.76,
       "sample_size": 9560
     },
     {
       "rule_a": "breakout",
       "rule_b": "breadth",
-      "agreement_rate": 95.66,
+      "agreement_rate": 95.75,
       "sample_size": 9560
     },
     {
       "rule_a": "breakout",
       "rule_b": "sector",
-      "agreement_rate": 95.66,
+      "agreement_rate": 95.75,
       "sample_size": 9560
     },
     {
       "rule_a": "breakout",
       "rule_b": "news",
-      "agreement_rate": 95.66,
+      "agreement_rate": 95.75,
       "sample_size": 9560
     },
     {
       "rule_a": "not_stale_entry",
       "rule_b": "volatility",
-      "agreement_rate": 95.6,
+      "agreement_rate": 95.54,
       "sample_size": 9560
     },
     {
       "rule_a": "confirmed_breakout",
       "rule_b": "ema_fresh_cross",
-      "agreement_rate": 95.21,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "cmf",
-      "rule_b": "accumulation",
-      "agreement_rate": 94.82,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "rsi_fresh_cross",
-      "rule_b": "breadth",
-      "agreement_rate": 94.58,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "rsi_fresh_cross",
-      "rule_b": "sector",
-      "agreement_rate": 94.58,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "rsi_fresh_cross",
-      "rule_b": "news",
-      "agreement_rate": 94.58,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "rsi_fresh_cross",
-      "rule_b": "squeeze_breakout",
-      "agreement_rate": 94.57,
+      "agreement_rate": 95.44,
       "sample_size": 9560
     },
     {
       "rule_a": "ema_alignment",
       "rule_b": "market_trend",
-      "agreement_rate": 94.55,
+      "agreement_rate": 94.7,
       "sample_size": 9560
     },
     {
       "rule_a": "ema_alignment",
       "rule_b": "market_score",
-      "agreement_rate": 94.55,
+      "agreement_rate": 94.7,
       "sample_size": 9560
     },
     {
       "rule_a": "confirmed_breakout",
       "rule_b": "pullback_entry",
-      "agreement_rate": 94.37,
+      "agreement_rate": 94.57,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "cmf",
+      "rule_b": "accumulation",
+      "agreement_rate": 94.56,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "rsi_fresh_cross",
+      "rule_b": "breadth",
+      "agreement_rate": 94.56,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "rsi_fresh_cross",
+      "rule_b": "sector",
+      "agreement_rate": 94.56,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "rsi_fresh_cross",
+      "rule_b": "news",
+      "agreement_rate": 94.56,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "rsi_fresh_cross",
+      "rule_b": "squeeze_breakout",
+      "agreement_rate": 94.55,
       "sample_size": 9560
     },
     {
       "rule_a": "price_above_ema20",
       "rule_b": "bollinger",
-      "agreement_rate": 93.76,
+      "agreement_rate": 93.7,
       "sample_size": 9560
     },
     {
       "rule_a": "ema_fresh_cross",
       "rule_b": "pullback_entry",
-      "agreement_rate": 93.6,
+      "agreement_rate": 93.65,
       "sample_size": 9560
     },
     {
       "rule_a": "breakout",
       "rule_b": "ema_fresh_cross",
-      "agreement_rate": 93.28,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "rsi_fresh_cross",
-      "rule_b": "pullback_entry",
-      "agreement_rate": 93.0,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "confirmed_breakout",
-      "rule_b": "rsi_fresh_cross",
-      "agreement_rate": 92.52,
-      "sample_size": 9560
-    },
-    {
-      "rule_a": "breakout",
-      "rule_b": "pullback_entry",
-      "agreement_rate": 92.3,
+      "agreement_rate": 93.49,
       "sample_size": 9560
     },
     {
       "rule_a": "volume_spike",
       "rule_b": "confirmed_breakout",
-      "agreement_rate": 92.04,
+      "agreement_rate": 93.21,
       "sample_size": 9560
     },
     {
-      "rule_a": "ema_fresh_cross",
+      "rule_a": "rsi_fresh_cross",
+      "rule_b": "pullback_entry",
+      "agreement_rate": 92.92,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "confirmed_breakout",
       "rule_b": "rsi_fresh_cross",
-      "agreement_rate": 91.87,
+      "agreement_rate": 92.68,
       "sample_size": 9560
     },
     {
-      "rule_a": "ema_alignment",
-      "rule_b": "sma_alignment",
-      "agreement_rate": 91.73,
+      "rule_a": "breakout",
+      "rule_b": "pullback_entry",
+      "agreement_rate": 92.44,
       "sample_size": 9560
     },
     {
       "rule_a": "volume",
       "rule_b": "volume_spike",
-      "agreement_rate": 90.81,
+      "agreement_rate": 92.26,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "ema_fresh_cross",
+      "rule_b": "rsi_fresh_cross",
+      "agreement_rate": 91.9,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "ema_alignment",
+      "rule_b": "sma_alignment",
+      "agreement_rate": 91.89,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "volume_spike",
+      "rule_b": "squeeze_breakout",
+      "agreement_rate": 91.17,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "volume_spike",
+      "rule_b": "breadth",
+      "agreement_rate": 91.16,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "volume_spike",
+      "rule_b": "sector",
+      "agreement_rate": 91.16,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "volume_spike",
+      "rule_b": "news",
+      "agreement_rate": 91.16,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "volume_spike",
+      "rule_b": "breakout",
+      "agreement_rate": 91.01,
       "sample_size": 9560
     },
     {
       "rule_a": "bollinger",
       "rule_b": "donchian",
-      "agreement_rate": 90.55,
+      "agreement_rate": 90.62,
       "sample_size": 9560
     },
     {
       "rule_a": "breakout",
       "rule_b": "rsi_fresh_cross",
-      "agreement_rate": 90.51,
+      "agreement_rate": 90.56,
+      "sample_size": 9560
+    },
+    {
+      "rule_a": "pullback",
+      "rule_b": "rsi_fresh_cross",
+      "agreement_rate": 90.3,
       "sample_size": 9560
     }
   ],
   "threshold_sensitivity": {
     "0-5": {
-      "trades": 77,
-      "win_rate": 41.56
+      "trades": 67,
+      "win_rate": 37.31
     },
     "5-10": {
-      "trades": 42,
-      "win_rate": 40.48
+      "trades": 35,
+      "win_rate": 62.86
     },
     "10-20": {
-      "trades": 37,
-      "win_rate": 54.05
+      "trades": 9,
+      "win_rate": 44.44
     },
     "20+": {
       "trades": 0,
@@ -717,21 +753,21 @@
     }
   },
   "buy_accuracy": {
-    "trades": 297,
-    "win_rate": 39.39,
-    "wins": 117,
+    "trades": 298,
+    "win_rate": 39.6,
+    "wins": 118,
     "losses": 180,
     "data_quality_issues": 0,
-    "avg_winner_pct": 4.14,
+    "avg_winner_pct": 4.24,
     "avg_loser_pct": -4.23,
     "largest_winner_pct": 23.07,
     "largest_loser_pct": -12.48,
-    "avg_holding_days": 6.3,
-    "avg_winner_holding_days": 7.6,
+    "avg_holding_days": 6.4,
+    "avg_winner_holding_days": 7.7,
     "avg_loser_holding_days": 5.6,
-    "gross_profit": 51261.84,
+    "gross_profit": 54221.08,
     "gross_loss": 76839.74,
-    "profit_factor": 0.67
+    "profit_factor": 0.71
   },
   "sell_accuracy": {
     "trades": 29,
@@ -765,6 +801,6 @@
   "exit_reason_breakdown": {
     "Risk Exit": 168,
     "Trailing/Stop": 117,
-    "Target Hit": 41
+    "Target Hit": 42
   }
 }
