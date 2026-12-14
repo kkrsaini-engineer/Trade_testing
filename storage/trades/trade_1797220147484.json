@@ -1,0 +1,18 @@
+{
+  "symbol": "WOCKPHARMA.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 5,
+  "entry_price": 2395.10009765625,
+  "exit_price": 2328.67,
+  "status": "CLOSED",
+  "realized_pnl": 538.9262288880855,
+  "realized_pnl_percent": -3.225136391033528,
+  "max_profit_percent": 8.387954329772802,
+  "max_drawdown_percent": 2.9017576371029317,
+  "regime": "BULL",
+  "confidence": 57.98,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 54.08 deducted",
+  "id": "trade_1797220147484",
+  "timestamp": 1797220147.4848807
+}

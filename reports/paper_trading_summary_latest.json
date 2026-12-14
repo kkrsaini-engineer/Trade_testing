@@ -1,17 +1,33 @@
 {
-  "date": "2026-12-11",
-  "opening_balance": 43540.26522704237,
-  "total_capital_in_positions": 410443.95000000007,
-  "remaining_balance": 57836.2875627224,
-  "portfolio_value": 468280.23756272247,
-  "realized_pnl": -29369.682576437768,
-  "portfolio_return_percent": -6.343952487455507,
+  "date": "2026-12-14",
+  "opening_balance": 47324.2875627224,
+  "total_capital_in_positions": 319003.66,
+  "remaining_balance": 150189.14191606146,
+  "portfolio_value": 469192.80191606143,
+  "realized_pnl": -29114.478223098682,
+  "portfolio_return_percent": -6.161439616787713,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "AARTIPHARM.NS",
-      "pnl": 2959.2456202799995
+      "symbol": "SAGILITY.NS",
+      "pnl": -1485.4396258620113
+    },
+    {
+      "symbol": "BECTORFOOD.NS",
+      "pnl": -2033.1569764800013
+    },
+    {
+      "symbol": "WOCKPHARMA.NS",
+      "pnl": 538.9262288880855
+    },
+    {
+      "symbol": "GESHIP.NS",
+      "pnl": -1225.0885304205337
+    },
+    {
+      "symbol": "SONACOMS.NS",
+      "pnl": 1225.368261274671
     }
   ],
-  "open_positions_now": 22
+  "open_positions_now": 18
 }
