@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 57836.2875627224,
-  "used_capital": 412605.15243911743,
+  "available_capital": 47324.2875627224,
+  "used_capital": 423117.15243911743,
   "total_pnl": -29369.682576437768,
   "total_pnl_percent": -5.873936515287554,
-  "exposure": 0.8252103048782349,
+  "exposure": 0.8462343048782348,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 474760.0055322182,
@@ -431,6 +431,25 @@
       "updated_at": 1796960925.405493,
       "partial_taken": false,
       "stop_level": 192.73
+    },
+    "TCS.NS": {
+      "symbol": "TCS.NS",
+      "quantity": 4,
+      "entry_price": 2628.0,
+      "current_price": 2628.0,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 2628.0,
+      "lowest_price": 2628.0,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797220033.3083558,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13466,5 +13485,5 @@
     "IDFCFIRSTB.NS": "Financial Services",
     "TI.NS": "Consumer Defensive"
   },
-  "saved_at": 1796960979.961786
+  "saved_at": 1797220033.3188636
 }
