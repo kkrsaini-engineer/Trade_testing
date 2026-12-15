@@ -1,0 +1,18 @@
+{
+  "symbol": "HIKAL.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 50,
+  "entry_price": 248.89999389648438,
+  "exit_price": 248.49,
+  "status": "OPEN",
+  "realized_pnl": -76.57060480877647,
+  "realized_pnl_percent": -0.6152720505137625,
+  "max_profit_percent": 0.8437148071562435,
+  "max_drawdown_percent": 0.36962391283424606,
+  "regime": "BULL",
+  "confidence": 61.03,
+  "reasons": "Below preferred risk/reward profile.; High market volatility.; High market volatility.; costs Rs 56.07 deducted",
+  "id": "trade_1797306585327",
+  "timestamp": 1797306585.3273497
+}

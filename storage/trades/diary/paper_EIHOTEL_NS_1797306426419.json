@@ -6,20 +6,34 @@
   "entry_price": 369.0,
   "buy_probability": 85.7,
   "buy_confidence": 72.58,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 66.07,
   "entry_reasons": [
     "Morning Executor: gap -1.13% (0.31x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'EIHOTEL.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'EIHOTEL.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-15",
+      "current_price": 366.45,
+      "current_pnl": -170.85000000000076,
+      "current_buy_confidence": 66.07,
+      "current_sell_confidence": 22.74,
+      "current_exit_score": 56.17,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797306426.419132,
-  "updated_at": 1797306426.419132
+  "updated_at": 1797306582.5520046
 }
