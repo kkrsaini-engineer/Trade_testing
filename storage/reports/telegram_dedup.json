@@ -1,22 +1,5 @@
 {
-  "2026-12-14": [
-    "mi_summary::2026-12-14 08:04:16.068145",
-    "morning_exec::2026-12-14::09:17:13.336554",
-    "paper_trading_started::2026-12-14::09:18:03.318160",
-    "monitoring_summary::2026-12-14::09:19:55.035733",
-    "holding_status::2026-12-14::part1::09:19:55.665481",
-    "holding_status::2026-12-14::part2::09:19:56.239060",
-    "holding_status::2026-12-14::part3::09:19:56.827747",
-    "holding_status::2026-12-14::part4::09:19:57.397868",
-    "portfolio_summary::2026-12-14::09:19:58.018745",
-    "analysis_summary::2026-12-14::09:19:59.257808",
-    "learning_summary::2026-12-14::09:20:02.265586",
-    "optimizer_recommendation::2026-12-14::09:20:03.078417",
-    "scan_started::2026-12-14::10:58:32.434024",
-    "watchlist_symbol_unavailable::2026-12-14",
-    "bhavcopy_status::2026-12-14",
-    "scan_completed::2026-12-14::13:19:20.973907",
-    "mi_summary::2026-12-14 15:07:58.765289",
-    "mi_summary::2026-12-15 00:10:40.597937"
+  "2026-12-15": [
+    "morning_exec::2026-12-15::09:18:07.410607"
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "id": "paper_BANKINDIA_NS_1797306446698",
+  "symbol": "BANKINDIA.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 143,
+  "entry_price": 173.8000030517578,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.95,
+  "reasons": "Morning Executor: gap -0.82% (0.25x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'BANKINDIA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797306446.699408
+}

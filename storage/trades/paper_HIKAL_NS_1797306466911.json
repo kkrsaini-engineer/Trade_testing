@@ -1,0 +1,13 @@
+{
+  "id": "paper_HIKAL_NS_1797306466911",
+  "symbol": "HIKAL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 100,
+  "entry_price": 248.89999389648438,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 70.67,
+  "reasons": "Morning Executor: gap -0.46% (0.10x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'HIKAL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797306466.9129324
+}

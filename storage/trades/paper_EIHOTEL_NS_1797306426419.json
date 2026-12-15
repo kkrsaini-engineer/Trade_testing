@@ -1,0 +1,13 @@
+{
+  "id": "paper_EIHOTEL_NS_1797306426419",
+  "symbol": "EIHOTEL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 67,
+  "entry_price": 369.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 72.58,
+  "reasons": "Morning Executor: gap -1.13% (0.31x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'EIHOTEL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797306426.4284918
+}

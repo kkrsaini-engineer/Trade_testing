@@ -1,0 +1,13 @@
+{
+  "id": "paper_DELHIVERY_NS_1797306487392",
+  "symbol": "DELHIVERY.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 53,
+  "entry_price": 470.0,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 69.17,
+  "reasons": "Morning Executor: gap +0.11% (0.04x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'DELHIVERY.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797306487.393854
+}
