@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_GRANULES_NS_1797392824938",
+  "symbol": "GRANULES.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-16",
+  "entry_price": 861.9000244140625,
+  "buy_probability": 91.94,
+  "buy_confidence": 79.02,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -0.35% (0.12x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'GRANULES.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1797392824.9382849,
+  "updated_at": 1797392824.938285
+}

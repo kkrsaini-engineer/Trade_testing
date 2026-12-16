@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 83143.00321727665,
-  "used_capital": 382323.5210952759,
-  "total_pnl": -29340.796921883535,
-  "total_pnl_percent": -5.868159384376707,
-  "exposure": 0.7646470421905518,
+  "available_capital": 41084.30289989384,
+  "used_capital": 424382.2214126587,
+  "total_pnl": -29340.79692188352,
+  "total_pnl_percent": -5.868159384376704,
+  "exposure": 0.8487644428253174,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 470885.5217769013,
@@ -412,6 +412,44 @@
       "updated_at": 1797306611.122192,
       "partial_taken": false,
       "stop_level": 446.54
+    },
+    "GRANULES.NS": {
+      "symbol": "GRANULES.NS",
+      "quantity": 29,
+      "entry_price": 861.9000244140625,
+      "current_price": 861.9000244140625,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 861.9000244140625,
+      "lowest_price": 861.9000244140625,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797392824.9382641,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "LT.NS": {
+      "symbol": "LT.NS",
+      "quantity": 4,
+      "entry_price": 4265.89990234375,
+      "current_price": 4265.89990234375,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 4265.89990234375,
+      "lowest_price": 4265.89990234375,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797392849.2051487,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13565,5 +13603,5 @@
     "HIKAL.NS": "Healthcare",
     "DELHIVERY.NS": "Industrials"
   },
-  "saved_at": 1797306622.41873
+  "saved_at": 1797392849.2085087
 }

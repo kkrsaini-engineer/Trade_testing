@@ -1,0 +1,13 @@
+{
+  "id": "paper_GRANULES_NS_1797392824938",
+  "symbol": "GRANULES.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 29,
+  "entry_price": 861.9000244140625,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 79.02,
+  "reasons": "Morning Executor: gap -0.35% (0.12x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'GRANULES.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797392824.970673
+}
