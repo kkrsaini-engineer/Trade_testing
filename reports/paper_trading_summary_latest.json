@@ -1,17 +1,25 @@
 {
-  "date": "2026-12-15",
-  "opening_balance": 50812.742090011656,
-  "total_capital_in_positions": 385586.4799999999,
-  "remaining_balance": 83143.00321727665,
-  "portfolio_value": 468729.4832172766,
-  "realized_pnl": -29340.796921883535,
-  "portfolio_return_percent": -6.254103356544685,
+  "date": "2026-12-16",
+  "opening_balance": 41084.30289989384,
+  "total_capital_in_positions": 389443.80999999994,
+  "remaining_balance": 76038.31880686368,
+  "portfolio_value": 465482.1288068636,
+  "realized_pnl": -32177.99133229649,
+  "portfolio_return_percent": -6.903574238627276,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "GAIL.NS",
-      "pnl": -944.2484070864223
+      "symbol": "PARAS.NS",
+      "pnl": 1539.2434075001286
+    },
+    {
+      "symbol": "NUVOCO.NS",
+      "pnl": -1412.1627700977763
+    },
+    {
+      "symbol": "TCS.NS",
+      "pnl": -243.56416999999965
     }
   ],
-  "open_positions_now": 21
+  "open_positions_now": 20
 }
