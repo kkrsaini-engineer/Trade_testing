@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 76038.31880686368,
-  "used_capital": 387758.22061920166,
+  "available_capital": 38860.11906931485,
+  "used_capital": 424936.4203567505,
   "total_pnl": -32177.99133229649,
   "total_pnl_percent": -6.435598266459299,
-  "exposure": 0.7755164412384034,
+  "exposure": 0.849872840713501,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 470659.2030781164,
@@ -393,6 +393,44 @@
       "updated_at": 1797392964.0374181,
       "partial_taken": false,
       "stop_level": 4119.13
+    },
+    "AWL.NS": {
+      "symbol": "AWL.NS",
+      "quantity": 157,
+      "entry_price": 158.5,
+      "current_price": 158.5,
+      "direction": "SELL",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 158.5,
+      "lowest_price": 158.5,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797479235.6854305,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "BANKBARODA.NS": {
+      "symbol": "BANKBARODA.NS",
+      "quantity": 43,
+      "entry_price": 285.8999938964844,
+      "current_price": 285.8999938964844,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 285.8999938964844,
+      "lowest_price": 285.8999938964844,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797479259.9374495,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13604,5 +13642,5 @@
     "DELHIVERY.NS": "Industrials",
     "LT.NS": "Industrials"
   },
-  "saved_at": 1797392979.26382
+  "saved_at": 1797479259.9493003
 }

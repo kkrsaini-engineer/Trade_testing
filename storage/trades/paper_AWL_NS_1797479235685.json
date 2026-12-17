@@ -1,0 +1,13 @@
+{
+  "id": "paper_AWL_NS_1797479235685",
+  "symbol": "AWL.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 157,
+  "entry_price": 158.5,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 72.63,
+  "reasons": "Morning Executor: gap +0.35% (0.15x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'AWL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797479235.7242432
+}
