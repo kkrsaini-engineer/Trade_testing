@@ -1,0 +1,18 @@
+{
+  "symbol": "SAMBHV.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 72,
+  "entry_price": 174.5,
+  "exit_price": 188.24,
+  "status": "OPEN",
+  "realized_pnl": 931.2709060800012,
+  "realized_pnl_percent": 7.41221669914041,
+  "max_profit_percent": 8.297991820939291,
+  "max_drawdown_percent": 0.18338528608524354,
+  "regime": "BULL",
+  "confidence": 75.2,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 58.01 deducted",
+  "id": "trade_1797479347099",
+  "timestamp": 1797479347.0999298
+}

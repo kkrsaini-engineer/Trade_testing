@@ -3,6 +3,16 @@
     "watchlist_symbol_unavailable::2026-12-16",
     "scan_completed::2026-12-17::05:50:27.220248",
     "mi_summary::2026-12-17 07:23:11.304192",
-    "morning_exec::2026-12-17::09:17:39.964825"
+    "morning_exec::2026-12-17::09:17:39.964825",
+    "paper_trading_started::2026-12-17::09:18:26.067174",
+    "monitoring_summary::2026-12-17::09:19:46.571819",
+    "holding_status::2026-12-17::part1::09:19:47.092635",
+    "holding_status::2026-12-17::part2::09:19:47.612648",
+    "holding_status::2026-12-17::part3::09:19:48.136310",
+    "holding_status::2026-12-17::part4::09:19:48.666731",
+    "portfolio_summary::2026-12-17::09:19:49.240479",
+    "analysis_summary::2026-12-17::09:19:50.449653",
+    "learning_summary::2026-12-17::09:19:53.383962",
+    "optimizer_recommendation::2026-12-17::09:19:54.117576"
   ]
 }

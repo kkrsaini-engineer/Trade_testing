@@ -1,0 +1,18 @@
+{
+  "symbol": "OBEROIRLTY.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 13,
+  "entry_price": 1884.0,
+  "exit_price": 1836.0,
+  "status": "CLOSED",
+  "realized_pnl": -718.0298399999997,
+  "realized_pnl_percent": -2.9316913277804986,
+  "max_profit_percent": 2.229299363057325,
+  "max_drawdown_percent": 2.547770700636943,
+  "regime": "BULL",
+  "confidence": 53.07,
+  "reasons": "Below preferred risk/reward profile.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; Risk engine flagged this symbol as unsafe (grade: REJECT, total_risk: 100/100). ValidationEngine rejected this HELD position during monitoring (upstream of RiskManager, which then forces an all-100 REJECT with no per-factor breakdown): 'Circuit breaker active.'. Raw components (0-100 each): atr=100 gap=100 overnight=100 news=100 liquidity=100 volatility=100 portfolio=100 sector=100 correlation=100 capital=100.; costs Rs 94.03 deducted",
+  "id": "trade_1797479349693",
+  "timestamp": 1797479349.6933565
+}

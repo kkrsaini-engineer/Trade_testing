@@ -1,0 +1,18 @@
+{
+  "symbol": "SBIN.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 22,
+  "entry_price": 1134.0,
+  "exit_price": 1090.29,
+  "status": "CLOSED",
+  "realized_pnl": -1056.6022108200027,
+  "realized_pnl_percent": -4.235218096921608,
+  "max_profit_percent": 0.9347421151620371,
+  "max_drawdown_percent": 5.379188712522046,
+  "regime": "BULL",
+  "confidence": 50.28,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 94.98 deducted",
+  "id": "trade_1797479384008",
+  "timestamp": 1797479384.0085492
+}
