@@ -6,20 +6,34 @@
   "entry_price": 521.0,
   "buy_probability": 86.03,
   "buy_confidence": 74.62,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 63.95,
   "entry_reasons": [
     "Morning Executor: gap +0.77% (0.35x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'KOTAKBANK.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'KOTAKBANK.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-18",
+      "current_price": 517.85,
+      "current_pnl": -144.89999999999895,
+      "current_buy_confidence": 63.95,
+      "current_sell_confidence": 28.2,
+      "current_exit_score": 57.23,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797565677.259511,
-  "updated_at": 1797565677.2595112
+  "updated_at": 1797565760.6811917
 }

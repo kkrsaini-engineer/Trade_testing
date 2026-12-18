@@ -1,25 +1,12 @@
 {
-  "date": "2026-12-17",
-  "opening_balance": 38860.11906931485,
-  "total_capital_in_positions": 347793.56000000006,
-  "remaining_balance": 111537.2940354842,
-  "portfolio_value": 459330.85403548426,
-  "realized_pnl": -37140.80610367595,
-  "portfolio_return_percent": -8.133829192903148,
+  "date": "2026-12-18",
+  "opening_balance": 37720.79351668537,
+  "total_capital_in_positions": 425174.22,
+  "remaining_balance": 37720.79351668537,
+  "portfolio_value": 462895.01351668534,
+  "realized_pnl": -35639.84662247479,
+  "portfolio_return_percent": -7.420997296662931,
   "opened_today": [],
-  "closed_today": [
-    {
-      "symbol": "OBEROIRLTY.NS",
-      "pnl": -718.0298399999997
-    },
-    {
-      "symbol": "MAHABANK.NS",
-      "pnl": 335.4205335617409
-    },
-    {
-      "symbol": "SBIN.NS",
-      "pnl": -1056.6022108200027
-    }
-  ],
-  "open_positions_now": 19
+  "closed_today": [],
+  "open_positions_now": 22
 }
