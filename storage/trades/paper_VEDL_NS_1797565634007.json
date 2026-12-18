@@ -1,0 +1,13 @@
+{
+  "id": "paper_VEDL_NS_1797565634007",
+  "symbol": "VEDL.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 109,
+  "entry_price": 228.0,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 72.03,
+  "reasons": "Morning Executor: gap +0.54% (0.19x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'VEDL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797565634.0153916
+}

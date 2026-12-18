@@ -1,0 +1,13 @@
+{
+  "id": "paper_FSL_NS_1797565656026",
+  "symbol": "FSL.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 85,
+  "entry_price": 294.1000061035156,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 73.65,
+  "reasons": "Morning Executor: gap -1.82% (0.58x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'FSL.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797565656.0287716
+}

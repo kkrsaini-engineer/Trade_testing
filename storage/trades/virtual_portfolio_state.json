@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 111537.2940354842,
-  "used_capital": 351033.6106109619,
+  "available_capital": 37720.79351668537,
+  "used_capital": 424850.11112976074,
   "total_pnl": -37140.80610367595,
   "total_pnl_percent": -7.428161220735191,
-  "exposure": 0.7020672212219238,
+  "exposure": 0.8497002222595215,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 467822.0086677035,
@@ -374,6 +374,63 @@
       "updated_at": 1797479354.9671175,
       "partial_taken": false,
       "stop_level": 271.32
+    },
+    "VEDL.NS": {
+      "symbol": "VEDL.NS",
+      "quantity": 109,
+      "entry_price": 228.0,
+      "current_price": 228.0,
+      "direction": "SELL",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 228.0,
+      "lowest_price": 228.0,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797565634.0075238,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "FSL.NS": {
+      "symbol": "FSL.NS",
+      "quantity": 85,
+      "entry_price": 294.1000061035156,
+      "current_price": 294.1000061035156,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 294.1000061035156,
+      "lowest_price": 294.1000061035156,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797565656.0263531,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "KOTAKBANK.NS": {
+      "symbol": "KOTAKBANK.NS",
+      "quantity": 46,
+      "entry_price": 521.0,
+      "current_price": 521.0,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 521.0,
+      "lowest_price": 521.0,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797565677.2594886,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13644,5 +13701,5 @@
     "BANKBARODA.NS": "Financial Services",
     "AWL.NS": "Consumer Defensive"
   },
-  "saved_at": 1797479389.1911037
+  "saved_at": 1797565677.2664437
 }
