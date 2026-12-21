@@ -1,0 +1,18 @@
+{
+  "symbol": "BANKBARODA.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 22,
+  "entry_price": 285.8999938964844,
+  "exit_price": 302.11,
+  "status": "OPEN",
+  "realized_pnl": 319.83782192413855,
+  "realized_pnl_percent": 5.085023828296185,
+  "max_profit_percent": 5.981114539550152,
+  "max_drawdown_percent": 0.40223641869007964,
+  "regime": "BULL",
+  "confidence": 70.66,
+  "reasons": "Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 36.78 deducted",
+  "id": "trade_1797824930974",
+  "timestamp": 1797824930.9748755
+}

@@ -1,12 +1,17 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "opening_balance": 37720.79351668537,
-  "total_capital_in_positions": 425174.22,
-  "remaining_balance": 37720.79351668537,
-  "portfolio_value": 462895.01351668534,
-  "realized_pnl": -35639.84662247479,
-  "portfolio_return_percent": -7.420997296662931,
+  "total_capital_in_positions": 404002.19000000006,
+  "remaining_balance": 58517.07571930991,
+  "portfolio_value": 462519.26571931,
+  "realized_pnl": -34836.49441985023,
+  "portfolio_return_percent": -7.496146856138005,
   "opened_today": [],
-  "closed_today": [],
-  "open_positions_now": 22
+  "closed_today": [
+    {
+      "symbol": "CIPLA.NS",
+      "pnl": 1390.328419599874
+    }
+  ],
+  "open_positions_now": 21
 }
