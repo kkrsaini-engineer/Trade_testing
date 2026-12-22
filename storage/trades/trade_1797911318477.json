@@ -1,0 +1,18 @@
+{
+  "symbol": "TI.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 43,
+  "entry_price": 571.0,
+  "exit_price": 527.75,
+  "status": "CLOSED",
+  "realized_pnl": -1952.0749287499982,
+  "realized_pnl_percent": -7.950453829470932,
+  "max_profit_percent": 0.9982508243487302,
+  "max_drawdown_percent": 7.880910683012258,
+  "regime": "SIDEWAYS",
+  "confidence": 49.88,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 92.32 deducted",
+  "id": "trade_1797911318477",
+  "timestamp": 1797911318.4776087
+}

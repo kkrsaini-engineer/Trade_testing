@@ -1,0 +1,18 @@
+{
+  "symbol": "AXISBANK.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 3,
+  "entry_price": 1373.0,
+  "exit_price": 1394.76,
+  "status": "CLOSED",
+  "realized_pnl": 798.2316539800006,
+  "realized_pnl_percent": 0.8728672512745851,
+  "max_profit_percent": 7.86598689002185,
+  "max_drawdown_percent": 0.3058994901675197,
+  "regime": "BULL",
+  "confidence": 51.57,
+  "reasons": "Excellent risk/reward profile.; Active stop-loss triggered.; Stop-loss triggered.; costs Rs 29.33 deducted",
+  "id": "trade_1797911335007",
+  "timestamp": 1797911335.0073607
+}
