@@ -1,0 +1,13 @@
+{
+  "id": "paper_NTPCGREEN_NS_1797911234021",
+  "symbol": "NTPCGREEN.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 245,
+  "entry_price": 80.04000091552734,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 77.23,
+  "reasons": "Morning Executor: gap +1.12% (0.64x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'NTPCGREEN.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797911234.0240061
+}

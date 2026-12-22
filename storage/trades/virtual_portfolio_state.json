@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 58517.07571930991,
-  "used_capital": 405345.61082458496,
+  "available_capital": 38907.27549500571,
+  "used_capital": 424955.41104888916,
   "total_pnl": -34836.49441985023,
   "total_pnl_percent": -6.967298883970045,
-  "exposure": 0.81069122164917,
+  "exposure": 0.8499108220977784,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 464360.1533775251,
@@ -412,6 +412,25 @@
       "updated_at": 1797824925.939715,
       "partial_taken": false,
       "stop_level": 499.79
+    },
+    "NTPCGREEN.NS": {
+      "symbol": "NTPCGREEN.NS",
+      "quantity": 245,
+      "entry_price": 80.04000091552734,
+      "current_price": 80.04000091552734,
+      "direction": "SELL",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 80.04000091552734,
+      "lowest_price": 80.04000091552734,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1797911234.0216618,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13703,5 +13722,5 @@
     "FSL.NS": "Technology",
     "VEDL.NS": "Basic Materials"
   },
-  "saved_at": 1797824948.8142538
+  "saved_at": 1797911234.026838
 }
