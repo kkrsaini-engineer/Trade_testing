@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_BSE_NS_1797997659452",
+  "symbol": "BSE.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-23",
+  "entry_price": 4285.89990234375,
+  "buy_probability": 87.49,
+  "buy_confidence": 74.55,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -0.05% (0.02x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'BSE.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1797997659.4527092,
+  "updated_at": 1797997659.4527092
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_ENGINERSIN_NS_1797997635354",
+  "symbol": "ENGINERSIN.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 76,
+  "entry_price": 327.5,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 75.13,
+  "reasons": "Morning Executor: gap +0.57% (0.14x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ENGINERSIN.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797997635.3664625
+}

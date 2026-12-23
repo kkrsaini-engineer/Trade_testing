@@ -1,0 +1,13 @@
+{
+  "id": "paper_ESSENTIA_NS_1797997684334",
+  "symbol": "ESSENTIA.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 30487,
+  "entry_price": 0.8199999928474426,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 72.48,
+  "reasons": "Morning Executor: gap -0.00% (0.00x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ESSENTIA.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1797997684.3361597
+}
