@@ -1,33 +1,17 @@
 {
-  "date": "2026-12-22",
-  "opening_balance": 38907.27549500571,
-  "total_capital_in_positions": 343449.80000000005,
-  "remaining_balance": 113894.07508459274,
-  "portfolio_value": 457343.8750845928,
-  "realized_pnl": -37539.84460595902,
-  "portfolio_return_percent": -8.531224983081442,
+  "date": "2026-12-23",
+  "opening_balance": 42575.235790934006,
+  "total_capital_in_positions": 377299.33999999997,
+  "remaining_balance": 78748.03101805993,
+  "portfolio_value": 456047.3710180599,
+  "realized_pnl": -39035.48910861187,
+  "portfolio_return_percent": -8.79052579638802,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "HIKAL.NS",
-      "pnl": -1171.0721991175533
-    },
-    {
-      "symbol": "TI.NS",
-      "pnl": -1952.0749287499982
-    },
-    {
-      "symbol": "AXISBANK.NS",
-      "pnl": 798.2316539800006
-    },
-    {
-      "symbol": "BANKINDIA.NS",
-      "pnl": -1682.4421568684493
-    },
-    {
-      "symbol": "AUROPHARMA.NS",
-      "pnl": 1476.8925655988708
+      "symbol": "RBLBANK.NS",
+      "pnl": -1434.4886151012836
     }
   ],
-  "open_positions_now": 17
+  "open_positions_now": 19
 }

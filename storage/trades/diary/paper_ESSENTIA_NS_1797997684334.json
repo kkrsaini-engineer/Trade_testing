@@ -6,20 +6,34 @@
   "entry_price": 0.8199999928474426,
   "buy_probability": 85.94,
   "buy_confidence": 72.48,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 56.79,
   "entry_reasons": [
     "Morning Executor: gap -0.00% (0.00x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'ESSENTIA.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'ESSENTIA.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-23",
+      "current_price": 0.81,
+      "current_pnl": 304.86978193998175,
+      "current_buy_confidence": 31.24,
+      "current_sell_confidence": 56.79,
+      "current_exit_score": 56.35,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1797997684.3345525,
-  "updated_at": 1797997684.3345528
+  "updated_at": 1797997765.850757
 }

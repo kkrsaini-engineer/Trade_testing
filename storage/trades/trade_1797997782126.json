@@ -1,0 +1,18 @@
+{
+  "symbol": "AEGISVOPAK.NS",
+  "direction": "BUY",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 40,
+  "entry_price": 305.6499938964844,
+  "exit_price": 325.49,
+  "status": "OPEN",
+  "realized_pnl": 736.9833661529788,
+  "realized_pnl_percent": 6.028000825043167,
+  "max_profit_percent": 6.576151318466235,
+  "max_drawdown_percent": 3.795192650140946,
+  "regime": "BULL",
+  "confidence": 55.11,
+  "reasons": "Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 56.62 deducted",
+  "id": "trade_1797997782126",
+  "timestamp": 1797997782.1264732
+}
