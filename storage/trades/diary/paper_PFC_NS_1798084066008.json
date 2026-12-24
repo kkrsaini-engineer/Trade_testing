@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_PFC_NS_1798084066008",
+  "symbol": "PFC.NS",
+  "direction": "SELL",
+  "entry_date": "2026-12-24",
+  "entry_price": 303.45001220703125,
+  "buy_probability": 86.45,
+  "buy_confidence": 71.24,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap +0.31% (0.14x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'PFC.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798084066.008147,
+  "updated_at": 1798084066.0081472
+}

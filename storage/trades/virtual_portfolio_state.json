@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 78748.03101805993,
-  "used_capital": 380741.8499061465,
+  "available_capital": 34638.680249016965,
+  "used_capital": 424851.2006751895,
   "total_pnl": -39035.48910861187,
   "total_pnl_percent": -7.807097821722375,
-  "exposure": 0.761483699812293,
+  "exposure": 0.849702401350379,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 462460.155394041,
@@ -374,6 +374,44 @@
       "updated_at": 1797997765.8481123,
       "partial_taken": false,
       "stop_level": 0.87
+    },
+    "ASHOKLEY.NS": {
+      "symbol": "ASHOKLEY.NS",
+      "quantity": 176,
+      "entry_price": 142.0,
+      "current_price": 142.0,
+      "direction": "SELL",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 142.0,
+      "lowest_price": 142.0,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1798084040.9326391,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "PFC.NS": {
+      "symbol": "PFC.NS",
+      "quantity": 63,
+      "entry_price": 303.45001220703125,
+      "current_price": 303.45001220703125,
+      "direction": "SELL",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 303.45001220703125,
+      "lowest_price": 303.45001220703125,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1798084066.0081244,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13781,5 +13819,5 @@
     "NTPCGREEN.NS": "Utilities",
     "ESSENTIA.NS": "Consumer Defensive"
   },
-  "saved_at": 1797997813.3601213
+  "saved_at": 1798084066.012979
 }

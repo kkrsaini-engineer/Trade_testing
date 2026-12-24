@@ -1,0 +1,13 @@
+{
+  "id": "paper_PFC_NS_1798084066008",
+  "symbol": "PFC.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 63,
+  "entry_price": 303.45001220703125,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 71.24,
+  "reasons": "Morning Executor: gap +0.31% (0.14x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'PFC.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084066.0102215
+}

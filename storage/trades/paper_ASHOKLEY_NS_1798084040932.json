@@ -1,0 +1,13 @@
+{
+  "id": "paper_ASHOKLEY_NS_1798084040932",
+  "symbol": "ASHOKLEY.NS",
+  "direction": "SELL",
+  "action": "OPEN",
+  "quantity": 176,
+  "entry_price": 142.0,
+  "status": "OPEN",
+  "regime": "BEAR",
+  "confidence": 73.13,
+  "reasons": "Morning Executor: gap +0.00% (0.00x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ASHOKLEY.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798084040.9367764
+}
