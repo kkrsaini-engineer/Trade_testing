@@ -1,122 +1,121 @@
 {
   "signal_counts": {
-    "NO_TRADE": 2540,
-    "SELL": 197,
-    "BUY": 164
+    "BUY": 136,
+    "SELL": 152,
+    "NO_TRADE": 2101
   },
-  "total_scans": 2901,
+  "total_scans": 2389,
   "buy_stats": {
-    "count": 164,
-    "avg_confidence": 69.63,
+    "count": 136,
+    "avg_confidence": 70.34,
     "min_confidence": 65.1,
-    "max_confidence": 81.9
+    "max_confidence": 82.42
   },
   "sell_stats": {
-    "count": 197,
-    "avg_confidence": 69.16,
-    "min_confidence": 64.91,
-    "max_confidence": 80.52
+    "count": 152,
+    "avg_confidence": 69.15,
+    "min_confidence": 65.21,
+    "max_confidence": 76.22
   },
   "no_trade_stats": {
-    "count": 2540
+    "count": 2101
   },
   "sell_signal_vs_opened": {
-    "sell_signals": 197,
-    "sell_trades_opened": 1,
-    "gap": 196,
+    "sell_signals": 152,
+    "sell_trades_opened": 2,
+    "gap": 150,
     "gap_reasons": {
-      "Not Attempted (ranked below daily candidate limit)": 89,
-      "Liquidity": 89,
-      "Risk Engine": 14,
-      "Insufficient Historical Candles": 2,
-      "Other / Not Recorded": 1
+      "Liquidity": 75,
+      "Not Attempted (ranked below daily candidate limit)": 52,
+      "Risk Engine": 20,
+      "Other / Not Recorded": 3
     }
   },
   "tier1_pass_rate": {
-    "buy": 19.82,
-    "sell": 55.98
+    "buy": 21.39,
+    "sell": 53.33
   },
   "tier_contribution": {
-    "buy_tier2_avg": 30.79,
-    "buy_tier2_n": 2901,
-    "buy_tier3_avg": 49.17,
-    "buy_tier3_n": 2901,
-    "sell_tier2_avg": 40.99,
-    "sell_tier2_n": 2901,
-    "sell_tier3_avg": 50.83,
-    "sell_tier3_n": 2901
+    "buy_tier2_avg": 30.05,
+    "buy_tier2_n": 2389,
+    "buy_tier3_avg": 49.54,
+    "buy_tier3_n": 2389,
+    "sell_tier2_avg": 41.75,
+    "sell_tier2_n": 2389,
+    "sell_tier3_avg": 50.46,
+    "sell_tier3_n": 2389
   },
   "tier4_rejection_reasons": {
-    "Decision engine rejected trade.": 2540,
-    "Average trading volume is too low.": 244,
-    "Risk manager rejected trade.": 27,
-    "NaN values detected.": 23,
-    "Position already exists.": 10,
+    "Decision engine rejected trade.": 2101,
+    "Average trading volume is too low.": 172,
+    "Risk manager rejected trade.": 56,
+    "NaN values detected.": 24,
+    "Position already exists.": 9,
     "Circuit breaker active.": 6,
-    "Insufficient historical candles.": 3,
-    "Invalid position size.": 3
+    "Invalid position size.": 2,
+    "Insufficient historical candles.": 1
   },
   "sector_stats": {
-    "UNKNOWN": {
-      "NO_TRADE": 9
+    "Financial Services": {
+      "BUY": 14,
+      "NO_TRADE": 224,
+      "SELL": 18
     },
     "Energy": {
-      "NO_TRADE": 41,
+      "SELL": 2,
+      "NO_TRADE": 36,
+      "BUY": 1
+    },
+    "Utilities": {
+      "NO_TRADE": 36,
+      "SELL": 3,
+      "BUY": 1
+    },
+    "Technology": {
+      "NO_TRADE": 168,
+      "BUY": 9,
+      "SELL": 11
+    },
+    "Communication Services": {
+      "NO_TRADE": 68,
+      "SELL": 9,
       "BUY": 1
     },
     "Basic Materials": {
-      "NO_TRADE": 406,
-      "SELL": 44,
-      "BUY": 19
-    },
-    "Consumer Defensive": {
-      "NO_TRADE": 185,
-      "SELL": 18,
-      "BUY": 8
-    },
-    "Industrials": {
-      "NO_TRADE": 525,
-      "SELL": 31,
-      "BUY": 37
+      "NO_TRADE": 346,
+      "BUY": 14,
+      "SELL": 32
     },
     "Consumer Cyclical": {
-      "NO_TRADE": 497,
-      "SELL": 38,
-      "BUY": 42
+      "NO_TRADE": 389,
+      "BUY": 38,
+      "SELL": 30
     },
-    "Financial Services": {
-      "SELL": 21,
-      "NO_TRADE": 284,
-      "BUY": 14
-    },
-    "Communication Services": {
-      "NO_TRADE": 90,
-      "SELL": 12,
-      "BUY": 1
-    },
-    "Real Estate": {
-      "NO_TRADE": 106,
-      "SELL": 12,
-      "BUY": 6
-    },
-    "Technology": {
-      "NO_TRADE": 197,
-      "SELL": 15,
-      "BUY": 12
+    "Industrials": {
+      "BUY": 27,
+      "NO_TRADE": 449,
+      "SELL": 26
     },
     "Healthcare": {
-      "NO_TRADE": 158,
-      "SELL": 2,
-      "BUY": 23
+      "BUY": 22,
+      "NO_TRADE": 143,
+      "SELL": 4
     },
-    "Utilities": {
-      "NO_TRADE": 42,
-      "SELL": 4,
-      "BUY": 1
+    "Consumer Defensive": {
+      "NO_TRADE": 154,
+      "BUY": 4,
+      "SELL": 10
+    },
+    "Real Estate": {
+      "NO_TRADE": 80,
+      "SELL": 7,
+      "BUY": 5
+    },
+    "UNKNOWN": {
+      "NO_TRADE": 8
     }
   },
   "unknown_sector_symbols": [
-    "DISAQ.NS",
     "ARTEMISMED.NS",
     "MAHSCOOTER.NS",
     "TCC.NS",
@@ -127,22 +126,22 @@
     "DISAQ.NS"
   ],
   "regime_percentages": {
-    "BEAR": 57.2,
-    "SIDEWAYS": 25.2,
-    "BULL": 17.6
+    "BULL": 18.0,
+    "BEAR": 55.6,
+    "SIDEWAYS": 26.5
   },
   "top_buy_sectors": [
     [
       "Consumer Cyclical",
-      42
+      38
     ],
     [
       "Industrials",
-      37
+      27
     ],
     [
       "Healthcare",
-      23
+      22
     ]
   ],
   "weakest_buy_sectors": [
@@ -155,66 +154,66 @@
       1
     ],
     [
-      "Communication Services",
+      "Utilities",
       1
     ]
   ],
   "rejection_funnel": {
-    "buy_side_scanned": 2704,
-    "buy_candidates": 164,
-    "rejected_by_trend": 2129,
+    "buy_side_scanned": 2237,
+    "buy_candidates": 136,
+    "rejected_by_trend": 1726,
     "rejected_by_risk": 0,
     "rejected_by_portfolio": 0,
     "rejected_by_liquidity": 0,
-    "rejected_by_score_threshold": 411,
+    "rejected_by_score_threshold": 375,
     "rejected_by_insufficient_history": 0,
     "rejected_by_other": 0,
     "other_reasons_breakdown": {},
-    "executed": 2
+    "executed": 0
   },
   "execution_summary": {
-    "buy_generated": 164,
-    "buy_executed": 2,
-    "buy_rejected": 162,
+    "buy_generated": 136,
+    "buy_executed": 0,
+    "buy_rejected": 136,
     "reasons": {
-      "Not Attempted (ranked below daily candidate limit)": 63,
-      "Liquidity": 54,
-      "Risk Engine (execution stage)": 20,
-      "Other": 18,
+      "Risk Engine (execution stage)": 44,
+      "Liquidity": 44,
+      "Not Attempted (ranked below daily candidate limit)": 36,
       "Capital / Portfolio Rules": 6,
+      "Other": 5,
       "Insufficient Historical Candles": 1
     }
   },
   "regime_stats": {
+    "BULL": {
+      "BUY": 136,
+      "NO_TRADE": 293
+    },
     "BEAR": {
-      "NO_TRADE": 1462,
-      "SELL": 197
+      "SELL": 152,
+      "NO_TRADE": 1176
     },
     "SIDEWAYS": {
-      "NO_TRADE": 730
-    },
-    "BULL": {
-      "NO_TRADE": 348,
-      "BUY": 164
+      "NO_TRADE": 632
     }
   },
   "top_rejection_reasons": {
-    "AI rejected the trade due to insufficient conviction.": 2540,
-    "SELL engine validation failed (combined score 57.5, need 65).": 18,
-    "BUY engine validation failed (combined score 45.0, need 65).": 18,
-    "BUY engine validation failed (combined score 39.5, need 65).": 17,
-    "SELL engine validation failed (combined score 58.3, need 65).": 17,
-    "SELL engine validation failed (combined score 58.1, need 65).": 17,
-    "BUY engine validation failed (combined score 43.3, need 65).": 16,
-    "BUY engine validation failed (combined score 41.6, need 65).": 16,
-    "BUY engine validation failed (combined score 42.7, need 65).": 16,
-    "BUY engine validation failed (combined score 43.8, need 65).": 16
+    "AI rejected the trade due to insufficient conviction.": 2101,
+    "SELL engine validation failed (combined score 57.3, need 65).": 19,
+    "SELL engine validation failed (combined score 57.5, need 65).": 17,
+    "BUY engine validation failed (combined score 46.0, need 65).": 15,
+    "SELL engine validation failed (combined score 57.6, need 65).": 15,
+    "SELL engine validation failed (combined score 60.5, need 65).": 14,
+    "BUY engine validation failed (combined score 45.0, need 65).": 14,
+    "BUY engine validation failed (combined score 41.3, need 65).": 14,
+    "BUY engine validation failed (combined score 41.8, need 65).": 13,
+    "SELL engine validation failed (combined score 59.3, need 65).": 13
   },
   "daily_summary": {
-    "2026-12-22": {
-      "NO_TRADE": 2540,
-      "SELL": 197,
-      "BUY": 164
+    "2026-12-23": {
+      "BUY": 136,
+      "SELL": 152,
+      "NO_TRADE": 2101
     }
   }
 }

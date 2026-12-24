@@ -6,20 +6,34 @@
   "entry_price": 142.0,
   "buy_probability": 87.79,
   "buy_confidence": 73.13,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 57.73,
   "entry_reasons": [
     "Morning Executor: gap +0.00% (0.00x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'ASHOKLEY.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'ASHOKLEY.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-24",
+      "current_price": 141.87,
+      "current_pnl": 22.8799999999992,
+      "current_buy_confidence": 31.85,
+      "current_sell_confidence": 57.73,
+      "current_exit_score": 56.35,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798084040.932665,
-  "updated_at": 1798084040.932665
+  "updated_at": 1798084164.594985
 }

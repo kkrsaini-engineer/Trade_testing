@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-23",
-  "opening_balance": 42575.235790934006,
-  "total_capital_in_positions": 377299.33999999997,
-  "remaining_balance": 78748.03101805993,
-  "portfolio_value": 456047.3710180599,
-  "realized_pnl": -39035.48910861187,
-  "portfolio_return_percent": -8.79052579638802,
+  "date": "2026-12-24",
+  "opening_balance": 34638.680249016965,
+  "total_capital_in_positions": 409263.4,
+  "remaining_balance": 47860.122384597256,
+  "portfolio_value": 457123.5223845973,
+  "realized_pnl": -38700.71547889094,
+  "portfolio_return_percent": -8.575295523080543,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "RBLBANK.NS",
-      "pnl": -1434.4886151012836
+      "symbol": "RALLIS.NS",
+      "pnl": 1258.6463155582696
     }
   ],
-  "open_positions_now": 19
+  "open_positions_now": 20
 }

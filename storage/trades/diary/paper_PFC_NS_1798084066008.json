@@ -6,20 +6,34 @@
   "entry_price": 303.45001220703125,
   "buy_probability": 86.45,
   "buy_confidence": 71.24,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 54.32,
   "entry_reasons": [
     "Morning Executor: gap +0.31% (0.14x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'PFC.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'PFC.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-24",
+      "current_price": 303.0,
+      "current_pnl": 28.35076904296875,
+      "current_buy_confidence": 30.93,
+      "current_sell_confidence": 54.32,
+      "current_exit_score": 56.35,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798084066.008147,
-  "updated_at": 1798084066.0081472
+  "updated_at": 1798084176.548563
 }

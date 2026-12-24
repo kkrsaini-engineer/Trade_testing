@@ -1,0 +1,18 @@
+{
+  "symbol": "RALLIS.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 66,
+  "entry_price": 188.00999450683594,
+  "exit_price": 175.11,
+  "status": "CLOSED",
+  "realized_pnl": 1258.6463155582696,
+  "realized_pnl_percent": 6.550123235518818,
+  "max_profit_percent": 6.946437923606713,
+  "max_drawdown_percent": 2.281798133218866,
+  "regime": "BEAR",
+  "confidence": 67.79,
+  "reasons": "Break-even stop activated.; Excellent risk/reward profile.; Final target achieved (previous session).; costs Rs 38.62 deducted",
+  "id": "trade_1798084147513",
+  "timestamp": 1798084147.5132005
+}
