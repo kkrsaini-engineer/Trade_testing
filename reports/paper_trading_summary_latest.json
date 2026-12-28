@@ -1,17 +1,21 @@
 {
-  "date": "2026-12-24",
-  "opening_balance": 34638.680249016965,
-  "total_capital_in_positions": 409263.4,
-  "remaining_balance": 47860.122384597256,
-  "portfolio_value": 457123.5223845973,
-  "realized_pnl": -38700.71547889094,
-  "portfolio_return_percent": -8.575295523080543,
+  "date": "2026-12-28",
+  "opening_balance": 47860.122384597256,
+  "total_capital_in_positions": 357944.83999999997,
+  "remaining_balance": 94274.04016967723,
+  "portfolio_value": 452218.8801696772,
+  "realized_pnl": -39734.97769381095,
+  "portfolio_return_percent": -9.556223966064561,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "RALLIS.NS",
-      "pnl": 1258.6463155582696
+      "symbol": "TECHM.NS",
+      "pnl": -1471.0899545600018
+    },
+    {
+      "symbol": "EIHOTEL.NS",
+      "pnl": -1719.9922603599975
     }
   ],
-  "open_positions_now": 20
+  "open_positions_now": 18
 }

@@ -152,3 +152,5 @@
 {"date": "2026-12-23", "symbol": "ESABINDIA.NS", "direction": "SELL", "entry_price": 4966.0}
 {"date": "2026-12-24", "symbol": "OMNI.NS", "direction": "BUY", "entry_price": 664.25}
 {"date": "2026-12-24", "symbol": "NIPPOBATRY.NS", "direction": "SELL", "entry_price": 279.8}
+{"date": "2026-12-28", "symbol": "PHOENIXLTD.NS", "direction": "BUY", "entry_price": 2300.0}
+{"date": "2026-12-28", "symbol": "AGRITECH.NS", "direction": "SELL", "entry_price": 83.05}

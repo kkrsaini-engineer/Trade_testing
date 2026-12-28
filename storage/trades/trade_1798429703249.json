@@ -1,0 +1,18 @@
+{
+  "symbol": "EIHOTEL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 67,
+  "entry_price": 369.0,
+  "exit_price": 344.72,
+  "status": "CLOSED",
+  "realized_pnl": -1719.9922603599975,
+  "realized_pnl_percent": -6.957053190793988,
+  "max_profit_percent": 2.5474238201854673,
+  "max_drawdown_percent": 6.7479658256055215,
+  "regime": "BULL",
+  "confidence": 55.58,
+  "reasons": "Below preferred risk/reward profile.; Active stop-loss triggered.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 93.23 deducted",
+  "id": "trade_1798429703249",
+  "timestamp": 1798429703.2494984
+}
