@@ -1,21 +1,12 @@
 {
-  "date": "2026-12-28",
-  "opening_balance": 47860.122384597256,
-  "total_capital_in_positions": 357944.83999999997,
+  "date": "2026-12-29",
+  "opening_balance": 94274.04016967723,
+  "total_capital_in_positions": 360173.32,
   "remaining_balance": 94274.04016967723,
-  "portfolio_value": 452218.8801696772,
-  "realized_pnl": -39734.97769381095,
-  "portfolio_return_percent": -9.556223966064561,
+  "portfolio_value": 454447.36016967724,
+  "realized_pnl": -39464.17769381095,
+  "portfolio_return_percent": -9.110527966064552,
   "opened_today": [],
-  "closed_today": [
-    {
-      "symbol": "TECHM.NS",
-      "pnl": -1471.0899545600018
-    },
-    {
-      "symbol": "EIHOTEL.NS",
-      "pnl": -1719.9922603599975
-    }
-  ],
+  "closed_today": [],
   "open_positions_now": 18
 }
