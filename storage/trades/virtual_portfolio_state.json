@@ -1,10 +1,10 @@
 {
   "total_capital": 500000.0,
-  "available_capital": 94274.04016967723,
-  "used_capital": 362837.5410377383,
-  "total_pnl": -39464.17769381095,
-  "total_pnl_percent": -7.89283553876219,
-  "exposure": 0.7256750820754766,
+  "available_capital": 32213.43958373973,
+  "used_capital": 424898.1416236758,
+  "total_pnl": -39464.177693810954,
+  "total_pnl_percent": -7.892835538762191,
+  "exposure": 0.8497962832473517,
   "risk_score": 0.0,
   "peak_equity": 503919.392473488,
   "day_start_equity": 460265.0223061891,
@@ -355,6 +355,63 @@
       "updated_at": 1798516099.447605,
       "partial_taken": false,
       "stop_level": 316.93
+    },
+    "ARVIND.NS": {
+      "symbol": "ARVIND.NS",
+      "quantity": 46,
+      "entry_price": 542.6500244140625,
+      "current_price": 542.6500244140625,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 542.6500244140625,
+      "lowest_price": 542.6500244140625,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1798602438.3748775,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "SONACOMS.NS": {
+      "symbol": "SONACOMS.NS",
+      "quantity": 24,
+      "entry_price": 1006.0,
+      "current_price": 1006.0,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 1006.0,
+      "lowest_price": 1006.0,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1798602464.8159149,
+      "partial_taken": false,
+      "stop_level": null
+    },
+    "APLLTD.NS": {
+      "symbol": "APLLTD.NS",
+      "quantity": 11,
+      "entry_price": 1177.699951171875,
+      "current_price": 1177.699951171875,
+      "direction": "BUY",
+      "unrealized_pnl": 0.0,
+      "unrealized_pnl_percent": 0.0,
+      "realized_pnl": 0.0,
+      "realized_pnl_percent": 0.0,
+      "highest_price": 1177.699951171875,
+      "lowest_price": 1177.699951171875,
+      "max_profit_percent": 0.0,
+      "max_drawdown_percent": 0.0,
+      "status": "OPEN",
+      "updated_at": 1798602490.911447,
+      "partial_taken": false,
+      "stop_level": null
     }
   },
   "closed_positions": [
@@ -13821,5 +13878,5 @@
     "ASHOKLEY.NS": "Industrials",
     "PFC.NS": "Financial Services"
   },
-  "saved_at": 1798516122.91974
+  "saved_at": 1798602490.9174833
 }

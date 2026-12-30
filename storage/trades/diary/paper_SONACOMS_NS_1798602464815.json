@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_SONACOMS_NS_1798602464815",
+  "symbol": "SONACOMS.NS",
+  "direction": "BUY",
+  "entry_date": "2026-12-30",
+  "entry_price": 1006.0,
+  "buy_probability": 87.1,
+  "buy_confidence": 72.98,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap +0.10% (0.04x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'SONACOMS.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798602464.8159328,
+  "updated_at": 1798602464.815933
+}
