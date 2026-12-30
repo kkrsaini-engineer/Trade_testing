@@ -6,20 +6,34 @@
   "entry_price": 542.6500244140625,
   "buy_probability": 87.94,
   "buy_confidence": 77.25,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 61.2,
   "entry_reasons": [
     "Morning Executor: gap -0.95% (0.31x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'ARVIND.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'ARVIND.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-30",
+      "current_price": 543.0,
+      "current_pnl": 16.098876953125,
+      "current_buy_confidence": 61.2,
+      "current_sell_confidence": 27.98,
+      "current_exit_score": 57.23,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798602438.3748965,
-  "updated_at": 1798602438.3748965
+  "updated_at": 1798602577.4786189
 }

@@ -6,20 +6,34 @@
   "entry_price": 1177.699951171875,
   "buy_probability": 84.98,
   "buy_confidence": 74.23,
-  "entry_thesis_confidence": null,
+  "entry_thesis_confidence": 67.02,
   "entry_reasons": [
     "Morning Executor: gap +0.14% (0.04x ATR, NORMAL band)",
-    "Company news check unavailable (Unable to fetch news for 'APLLTD.NS'.) \u2014 proceeded without it. | No macro headlines available."
+    "Company news check unavailable (Unable to fetch news for 'APLLTD.NS'.) — proceeded without it. | No macro headlines available."
   ],
-  "daily_log": [],
+  "daily_log": [
+    {
+      "date": "2026-12-30",
+      "current_price": 1174.2,
+      "current_pnl": -38.4994628906245,
+      "current_buy_confidence": 67.02,
+      "current_sell_confidence": 23.45,
+      "current_exit_score": 55.73,
+      "recommendation": "HOLD",
+      "notes": [
+        "Below preferred risk/reward profile.",
+        "Continue holding position."
+      ]
+    }
+  ],
   "status": "OPEN",
   "exit_date": null,
   "exit_price": null,
   "exit_reason": null,
-  "holding_days": 0,
+  "holding_days": 1,
   "max_profit_percent": 0.0,
   "max_drawdown_percent": 0.0,
   "final_pnl": null,
   "created_at": 1798602490.9114685,
-  "updated_at": 1798602490.9114687
+  "updated_at": 1798602582.5221179
 }

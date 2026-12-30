@@ -1,0 +1,18 @@
+{
+  "symbol": "CONCOR.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 24,
+  "entry_price": 411.3500061035156,
+  "exit_price": 393.0,
+  "status": "OPEN",
+  "realized_pnl": 409.2758746589361,
+  "realized_pnl_percent": 4.145657272661116,
+  "max_profit_percent": 4.460922774095662,
+  "max_drawdown_percent": 0.8386973716453385,
+  "regime": "BEAR",
+  "confidence": 54.21,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 31.12 deducted",
+  "id": "trade_1798602602703",
+  "timestamp": 1798602602.7036035
+}
