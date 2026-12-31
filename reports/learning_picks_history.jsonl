@@ -158,3 +158,5 @@
 {"date": "2026-12-29", "symbol": "KAKATCEM.NS", "direction": "SELL", "entry_price": 88.02}
 {"date": "2026-12-30", "symbol": "MANGLMCEM.NS", "direction": "BUY", "entry_price": 988.0}
 {"date": "2026-12-30", "symbol": "KAKATCEM.NS", "direction": "SELL", "entry_price": 88.02}
+{"date": "2026-12-31", "symbol": "OMNI.NS", "direction": "BUY", "entry_price": 698.25}
+{"date": "2026-12-31", "symbol": "AGRITECH.NS", "direction": "SELL", "entry_price": 78.59}

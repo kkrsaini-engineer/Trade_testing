@@ -1,0 +1,18 @@
+{
+  "symbol": "NTPCGREEN.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 122,
+  "entry_price": 80.04000091552734,
+  "exit_price": 77.25,
+  "status": "OPEN",
+  "realized_pnl": 309.43398070243774,
+  "realized_pnl_percent": 3.168845671047843,
+  "max_profit_percent": 5.0474773479714,
+  "max_drawdown_percent": 0.06246762106540668,
+  "regime": "BEAR",
+  "confidence": 53.48,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved (previous session).; costs Rs 30.95 deducted",
+  "id": "trade_1798688896891",
+  "timestamp": 1798688896.8918438
+}

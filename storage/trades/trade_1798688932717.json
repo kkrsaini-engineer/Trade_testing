@@ -1,0 +1,18 @@
+{
+  "symbol": "FSL.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 85,
+  "entry_price": 294.1000061035156,
+  "exit_price": 283.63,
+  "status": "CLOSED",
+  "realized_pnl": -985.2060446250775,
+  "realized_pnl_percent": -3.9410605603492272,
+  "max_profit_percent": 5.457325251069586,
+  "max_drawdown_percent": 4.148252959483843,
+  "regime": "SIDEWAYS",
+  "confidence": 48.94,
+  "reasons": "Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 95.26 deducted",
+  "id": "trade_1798688932717",
+  "timestamp": 1798688932.7172968
+}

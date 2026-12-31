@@ -1,0 +1,18 @@
+{
+  "symbol": "ESSENTIA.NS",
+  "direction": "SELL",
+  "action": "PARTIAL_CLOSE",
+  "quantity": 15244,
+  "entry_price": 0.8199999928474426,
+  "exit_price": 0.76,
+  "status": "OPEN",
+  "realized_pnl": 875.8344598542187,
+  "realized_pnl_percent": 7.006630897512653,
+  "max_profit_percent": 7.317072362292734,
+  "max_drawdown_percent": 1.219513078022403,
+  "regime": "BEAR",
+  "confidence": 57.06,
+  "reasons": "Break-even stop activated.; Partial profit target reached.; Excellent risk/reward profile.; Partial target achieved.; costs Rs 38.81 deducted",
+  "id": "trade_1798688916407",
+  "timestamp": 1798688916.4075427
+}
