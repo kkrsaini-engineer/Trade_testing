@@ -1,29 +1,25 @@
 {
-  "date": "2026-12-31",
-  "opening_balance": 42495.11560488306,
-  "total_capital_in_positions": 291496.27,
-  "remaining_balance": 159591.8108786731,
-  "portfolio_value": 451088.0808786731,
-  "realized_pnl": -41273.997283105346,
-  "portfolio_return_percent": -9.782383824265375,
+  "date": "2027-01-01",
+  "opening_balance": 36270.76084510377,
+  "total_capital_in_positions": 364222.48,
+  "remaining_balance": 91891.11966879846,
+  "portfolio_value": 456113.59966879844,
+  "realized_pnl": -40325.71827492713,
+  "portfolio_return_percent": -8.777280066240312,
   "opened_today": [],
   "closed_today": [
     {
-      "symbol": "BSE.NS",
-      "pnl": -1260.1427647440414
+      "symbol": "ESSENTIA.NS",
+      "pnl": 2667.7361909555793
     },
     {
-      "symbol": "FSL.NS",
-      "pnl": -985.2060446250775
+      "symbol": "VEDL.NS",
+      "pnl": -80.22225600000021
     },
     {
-      "symbol": "GRANULES.NS",
-      "pnl": -991.3357941036371
-    },
-    {
-      "symbol": "SAMBHV.NS",
-      "pnl": 875.3476000800016
+      "symbol": "LT.NS",
+      "pnl": -506.1801517552376
     }
   ],
-  "open_positions_now": 17
+  "open_positions_now": 19
 }

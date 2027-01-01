@@ -160,3 +160,5 @@
 {"date": "2026-12-30", "symbol": "KAKATCEM.NS", "direction": "SELL", "entry_price": 88.02}
 {"date": "2026-12-31", "symbol": "OMNI.NS", "direction": "BUY", "entry_price": 698.25}
 {"date": "2026-12-31", "symbol": "AGRITECH.NS", "direction": "SELL", "entry_price": 78.59}
+{"date": "2027-01-01", "symbol": "LENSKART.NS", "direction": "BUY", "entry_price": 745.0}
+{"date": "2027-01-01", "symbol": "CURAA.NS", "direction": "SELL", "entry_price": 59.16}

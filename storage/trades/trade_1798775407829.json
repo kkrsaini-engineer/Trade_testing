@@ -1,0 +1,18 @@
+{
+  "symbol": "VEDL.NS",
+  "direction": "SELL",
+  "action": "CLOSE",
+  "quantity": 109,
+  "entry_price": 228.0,
+  "exit_price": 228.0,
+  "status": "CLOSED",
+  "realized_pnl": -80.22225600000021,
+  "realized_pnl_percent": -0.32280000000000086,
+  "max_profit_percent": 5.092105530855949,
+  "max_drawdown_percent": 1.5350877192982455,
+  "regime": "BEAR",
+  "confidence": 50.71,
+  "reasons": "Excellent risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 80.22 deducted",
+  "id": "trade_1798775407829",
+  "timestamp": 1798775407.8298051
+}

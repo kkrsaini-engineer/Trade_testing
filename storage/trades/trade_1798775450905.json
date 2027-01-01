@@ -1,0 +1,18 @@
+{
+  "symbol": "LT.NS",
+  "direction": "BUY",
+  "action": "CLOSE",
+  "quantity": 4,
+  "entry_price": 4265.89990234375,
+  "exit_price": 4156.94,
+  "status": "CLOSED",
+  "realized_pnl": -506.1801517552376,
+  "realized_pnl_percent": -2.9664324254135366,
+  "max_profit_percent": 2.2926063716360767,
+  "max_drawdown_percent": 3.0450761930063344,
+  "regime": "BULL",
+  "confidence": 48.81,
+  "reasons": "Healthy risk/reward profile.; Stop-loss was touched in the previous session.; Stop-loss triggered (previous session).; costs Rs 70.34 deducted",
+  "id": "trade_1798775450905",
+  "timestamp": 1798775450.9059682
+}
