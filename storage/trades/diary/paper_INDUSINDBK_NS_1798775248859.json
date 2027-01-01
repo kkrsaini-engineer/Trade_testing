@@ -1,0 +1,25 @@
+{
+  "trade_id": "paper_INDUSINDBK_NS_1798775248859",
+  "symbol": "INDUSINDBK.NS",
+  "direction": "BUY",
+  "entry_date": "2027-01-01",
+  "entry_price": 999.0,
+  "buy_probability": 90.68,
+  "buy_confidence": 78.03,
+  "entry_thesis_confidence": null,
+  "entry_reasons": [
+    "Morning Executor: gap -2.06% (0.73x ATR, NORMAL band)",
+    "Company news check unavailable (Unable to fetch news for 'INDUSINDBK.NS'.) \u2014 proceeded without it. | No macro headlines available."
+  ],
+  "daily_log": [],
+  "status": "OPEN",
+  "exit_date": null,
+  "exit_price": null,
+  "exit_reason": null,
+  "holding_days": 0,
+  "max_profit_percent": 0.0,
+  "max_drawdown_percent": 0.0,
+  "final_pnl": null,
+  "created_at": 1798775248.8593276,
+  "updated_at": 1798775248.8593276
+}

@@ -1,0 +1,13 @@
+{
+  "id": "paper_LENSKART_NS_1798775227524",
+  "symbol": "LENSKART.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 34,
+  "entry_price": 717.7000122070312,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 81.66,
+  "reasons": "Morning Executor: gap -3.66% (1.47x ATR, WARNING band); Company news check unavailable (Unable to fetch news for 'LENSKART.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775227.531047
+}

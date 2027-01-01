@@ -1,0 +1,13 @@
+{
+  "id": "paper_ITCHOTELS_NS_1798775291405",
+  "symbol": "ITCHOTELS.NS",
+  "direction": "BUY",
+  "action": "OPEN",
+  "quantity": 125,
+  "entry_price": 199.9499969482422,
+  "status": "OPEN",
+  "regime": "BULL",
+  "confidence": 76.8,
+  "reasons": "Morning Executor: gap +0.06% (0.02x ATR, NORMAL band); Company news check unavailable (Unable to fetch news for 'ITCHOTELS.NS'.) \u2014 proceeded without it. | No macro headlines available.",
+  "timestamp": 1798775291.4074354
+}
